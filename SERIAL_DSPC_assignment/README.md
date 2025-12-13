@@ -53,8 +53,7 @@ If use terminal, you have to perform the following steps:
                                                         |-- <your project folder>
 ```
 
-* <scale factor> is the scale factor that you want to use to upscale the image,
-   or you can enter "-1" to use a declared list of scale for the processing (from 1 to 3, interval 0.2)
+* <scale factor> is the scale factor that you want to use to upscale the image, or you can enter "-1" to use a declared list of scale for the processing (from 1 to 3, interval 0.2)
 
 * <image name> and <scale factor> is not the must, if you leave them empty you will redirected to interactive Command-Line Interface.
 				 
