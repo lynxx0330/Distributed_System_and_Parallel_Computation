@@ -1,0 +1,2354 @@
+
+2025-05-07 00:29:19:
+		ImageName: downscaled_smallsized.jpg
+		ImageSizeBefore: 30.250000 KB
+		ImageSizeAfter: 121.000000 KB
+		DimensionBefore: 176 x 176
+		DimensionAfter: 352 x 352
+		ProcessDateTime: 2025-05-07 00:29:19
+		ProcessedTime: 0.078218 s
+		ScaleFactor: 2.000000
+		SharpenLevel: 2.000000
+
+2025-05-07 00:49:53:
+		ImageName: img1.jpg
+		ImageSizeBefore: 731.000000 KB
+		ImageSizeAfter: 2924.000000 KB
+		DimensionBefore: 1024 x 731
+		DimensionAfter: 2048 x 1462
+		ProcessDateTime: 2025-05-07 00:49:53
+		ProcessedTime: 2.202770 s
+		ScaleFactor: 2.000000
+		SharpenLevel: 2.000000
+
+2025-05-07 00:51:06:
+		ImageName: img1.jpg
+		ImageSizeBefore: 731.000000 KB
+		ImageSizeAfter: 2924.000000 KB
+		DimensionBefore: 1024 x 731
+		DimensionAfter: 2048 x 1462
+		ProcessDateTime: 2025-05-07 00:51:06
+		ProcessedTime: 1.885046 s
+		ScaleFactor: 2.000000
+		SharpenLevel: 2.000000
+
+2025-05-07 10:15:46:
+		ImageName: img1.jpg
+		ImageSizeBefore: 731.000000 KB
+		ImageSizeAfter: 2924.000000 KB
+		DimensionBefore: 1024 x 731
+		DimensionAfter: 2048 x 1462
+		ProcessDateTime: 2025-05-07 10:15:46
+		ProcessedTime: 1.940089 s
+		ScaleFactor: 2.000000
+		SharpenLevel: 2.000000
+
+2025-05-07 10:19:42:
+		ImageName: img1.jpg
+		ImageSizeBefore: 731.000000 KB
+		ImageSizeAfter: 2924.000000 KB
+		DimensionBefore: 1024 x 731
+		DimensionAfter: 2048 x 1462
+		ProcessDateTime: 2025-05-07 10:19:42
+		ProcessedTime: 1.927889 s
+		ScaleFactor: 2.000000
+		SharpenLevel: 2.000000
+
+2025-05-07 10:20:06:
+		ImageName: img99.jpg
+		ImageSizeBefore: 187.011719 KB
+		ImageSizeAfter: 748.046875 KB
+		DimensionBefore: 500 x 383
+		DimensionAfter: 1000 x 766
+		ProcessDateTime: 2025-05-07 10:20:06
+		ProcessedTime: 0.482629 s
+		ScaleFactor: 2.000000
+		SharpenLevel: 2.000000
+
+2025-05-07 11:10:23:
+		ImageName: img10.jpg
+		ImageSizeBefore: 49.438477 KB
+		ImageSizeAfter: 197.753906 KB
+		DimensionBefore: 225 x 225
+		DimensionAfter: 450 x 450
+		ProcessDateTime: 2025-05-07 11:10:23
+		ProcessedTime: 0.128457 s
+		ScaleFactor: 2.000000
+		SharpenLevel: 2.000000
+
+2025-05-07 11:12:54:
+		ImageName: downscaled_smallsized.jpg
+		ImageSizeBefore: 30.250000 KB
+		ImageSizeAfter: 121.000000 KB
+		DimensionBefore: 176 x 176
+		DimensionAfter: 352 x 352
+		ProcessDateTime: 2025-05-07 11:12:54
+		ProcessedTime: 0.078879 s
+		ScaleFactor: 2.000000
+		SharpenLevel: 2.000000
+
+2025-05-07 11:14:02:
+		ImageName: downscaled_smallsized.jpg
+		ImageSizeBefore: 30.250000 KB
+		ImageSizeAfter: 121.000000 KB
+		DimensionBefore: 176 x 176
+		DimensionAfter: 352 x 352
+		ProcessDateTime: 2025-05-07 11:14:02
+		ProcessedTime: 0.086634 s
+		ScaleFactor: 2.000000
+		SharpenLevel: 2.000000
+
+2025-05-07 11:26:24:
+		ImageName: downscaled_smallsized.jpg
+		ImageSizeBefore: 30.250000 KB
+		ImageSizeAfter: 121.000000 KB
+		DimensionBefore: 176 x 176
+		DimensionAfter: 352 x 352
+		ProcessDateTime: 2025-05-07 11:26:24
+		ProcessedTime: 0.081196 s
+		ScaleFactor: 2.000000
+		SharpenLevel: 2.000000
+
+2025-05-07 11:33:11:
+		ImageName: downscaled_smallsized.jpg
+		ImageSizeBefore: 30.250000 KB
+		ImageSizeAfter: 121.000000 KB
+		DimensionBefore: 176 x 176
+		DimensionAfter: 352 x 352
+		ProcessDateTime: 2025-05-07 11:33:11
+		ProcessedTime: 0.078769 s
+		ScaleFactor: 2.000000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:28:06:
+		ImageName: img10.jpg
+		ImageSizeBefore: 49.438477 KB
+		ImageSizeAfter: 197.753906 KB
+		DimensionBefore: 225 x 225
+		DimensionAfter: 450 x 450
+		ProcessDateTime: 2025-05-08 21:28:06
+		ProcessedTime: 0.168685 s
+		ScaleFactor: 2.000000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:28:43:
+		ImageName: downscaled_smallsized.jpg
+		ImageSizeBefore: 30.250000 KB
+		ImageSizeAfter: 68.062500 KB
+		DimensionBefore: 176 x 176
+		DimensionAfter: 264 x 264
+		ProcessDateTime: 2025-05-08 21:28:43
+		ProcessedTime: 0.043969 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:28:44:
+		ImageName: img1.jpg
+		ImageSizeBefore: 731.000000 KB
+		ImageSizeAfter: 1644.000000 KB
+		DimensionBefore: 1024 x 731
+		DimensionAfter: 1536 x 1096
+		ProcessDateTime: 2025-05-08 21:28:44
+		ProcessedTime: 1.126727 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:28:44:
+		ImageName: img10.jpg
+		ImageSizeBefore: 49.438477 KB
+		ImageSizeAfter: 110.907227 KB
+		DimensionBefore: 225 x 225
+		DimensionAfter: 337 x 337
+		ProcessDateTime: 2025-05-08 21:28:44
+		ProcessedTime: 0.072714 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:28:45:
+		ImageName: img100.jpg
+		ImageSizeBefore: 186.035156 KB
+		ImageSizeAfter: 418.212891 KB
+		DimensionBefore: 381 x 500
+		DimensionAfter: 571 x 750
+		ProcessDateTime: 2025-05-08 21:28:45
+		ProcessedTime: 0.269061 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:28:46:
+		ImageName: img101.jpg
+		ImageSizeBefore: 454.687500 KB
+		ImageSizeAfter: 1023.046875 KB
+		DimensionBefore: 800 x 582
+		DimensionAfter: 1200 x 873
+		ProcessDateTime: 2025-05-08 21:28:46
+		ProcessedTime: 0.706165 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:28:50:
+		ImageName: img102.jpg
+		ImageSizeBefore: 1536.000000 KB
+		ImageSizeAfter: 3456.000000 KB
+		DimensionBefore: 1536 x 1024
+		DimensionAfter: 2304 x 1536
+		ProcessDateTime: 2025-05-08 21:28:49
+		ProcessedTime: 2.266364 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:28:54:
+		ImageName: img103.jpg
+		ImageSizeBefore: 1718.377930 KB
+		ImageSizeAfter: 3864.390625 KB
+		DimensionBefore: 1163 x 1513
+		DimensionAfter: 1744 x 2269
+		ProcessDateTime: 2025-05-08 21:28:53
+		ProcessedTime: 2.554180 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:28:56:
+		ImageName: img104.jpg
+		ImageSizeBefore: 1225.000000 KB
+		ImageSizeAfter: 2756.250000 KB
+		DimensionBefore: 1120 x 1120
+		DimensionAfter: 1680 x 1680
+		ProcessDateTime: 2025-05-08 21:28:56
+		ProcessedTime: 1.774852 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:28:59:
+		ImageName: img105.jpg
+		ImageSizeBefore: 1091.601562 KB
+		ImageSizeAfter: 2455.312500 KB
+		DimensionBefore: 1035 x 1080
+		DimensionAfter: 1552 x 1620
+		ProcessDateTime: 2025-05-08 21:28:59
+		ProcessedTime: 1.624811 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:28:59:
+		ImageName: img106.jpg
+		ImageSizeBefore: 49.268555 KB
+		ImageSizeAfter: 110.523438 KB
+		DimensionBefore: 251 x 201
+		DimensionAfter: 376 x 301
+		ProcessDateTime: 2025-05-08 21:28:59
+		ProcessedTime: 0.071102 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:28:59:
+		ImageName: img107.jpg
+		ImageSizeBefore: 49.232422 KB
+		ImageSizeAfter: 110.639648 KB
+		DimensionBefore: 277 x 182
+		DimensionAfter: 415 x 273
+		ProcessDateTime: 2025-05-08 21:28:59
+		ProcessedTime: 0.072360 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:29:01:
+		ImageName: img108.jpg
+		ImageSizeBefore: 603.316406 KB
+		ImageSizeAfter: 1357.461914 KB
+		DimensionBefore: 786 x 786
+		DimensionAfter: 1179 x 1179
+		ProcessDateTime: 2025-05-08 21:29:00
+		ProcessedTime: 0.891285 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:29:02:
+		ImageName: img109.jpg
+		ImageSizeBefore: 719.970703 KB
+		ImageSizeAfter: 1619.384766 KB
+		DimensionBefore: 983 x 750
+		DimensionAfter: 1474 x 1125
+		ProcessDateTime: 2025-05-08 21:29:02
+		ProcessedTime: 1.077655 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:29:05:
+		ImageName: img11.jpg
+		ImageSizeBefore: 971.484375 KB
+		ImageSizeAfter: 2184.960938 KB
+		DimensionBefore: 829 x 1200
+		DimensionAfter: 1243 x 1800
+		ProcessDateTime: 2025-05-08 21:29:04
+		ProcessedTime: 1.449231 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:29:08:
+		ImageName: img110.jpg
+		ImageSizeBefore: 1406.250000 KB
+		ImageSizeAfter: 3164.062500 KB
+		DimensionBefore: 1200 x 1200
+		DimensionAfter: 1800 x 1800
+		ProcessDateTime: 2025-05-08 21:29:08
+		ProcessedTime: 2.118486 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:29:08:
+		ImageName: img111.jpg
+		ImageSizeBefore: 166.845703 KB
+		ImageSizeAfter: 375.029297 KB
+		DimensionBefore: 510 x 335
+		DimensionAfter: 765 x 502
+		ProcessDateTime: 2025-05-08 21:29:08
+		ProcessedTime: 0.244375 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:29:08:
+		ImageName: img112.jpg
+		ImageSizeBefore: 43.476562 KB
+		ImageSizeAfter: 97.617188 KB
+		DimensionBefore: 280 x 159
+		DimensionAfter: 420 x 238
+		ProcessDateTime: 2025-05-08 21:29:08
+		ProcessedTime: 0.064032 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:29:09:
+		ImageName: img113.jpg
+		ImageSizeBefore: 125.683594 KB
+		ImageSizeAfter: 282.788086 KB
+		DimensionBefore: 450 x 286
+		DimensionAfter: 675 x 429
+		ProcessDateTime: 2025-05-08 21:29:09
+		ProcessedTime: 0.191761 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:29:09:
+		ImageName: img114.jpg
+		ImageSizeBefore: 49.089844 KB
+		ImageSizeAfter: 110.244141 KB
+		DimensionBefore: 177 x 284
+		DimensionAfter: 265 x 426
+		ProcessDateTime: 2025-05-08 21:29:09
+		ProcessedTime: 0.069794 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:29:09:
+		ImageName: img115.jpg
+		ImageSizeBefore: 49.321289 KB
+		ImageSizeAfter: 110.640625 KB
+		DimensionBefore: 195 x 259
+		DimensionAfter: 292 x 388
+		ProcessDateTime: 2025-05-08 21:29:09
+		ProcessedTime: 0.075374 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:29:09:
+		ImageName: img116.jpg
+		ImageSizeBefore: 25.875000 KB
+		ImageSizeAfter: 58.218750 KB
+		DimensionBefore: 184 x 144
+		DimensionAfter: 276 x 216
+		ProcessDateTime: 2025-05-08 21:29:09
+		ProcessedTime: 0.038677 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:29:10:
+		ImageName: img117.jpg
+		ImageSizeBefore: 313.964844 KB
+		ImageSizeAfter: 706.054688 KB
+		DimensionBefore: 643 x 500
+		DimensionAfter: 964 x 750
+		ProcessDateTime: 2025-05-08 21:29:10
+		ProcessedTime: 0.488146 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:29:11:
+		ImageName: img118.jpg
+		ImageSizeBefore: 338.165039 KB
+		ImageSizeAfter: 760.000000 KB
+		DimensionBefore: 683 x 507
+		DimensionAfter: 1024 x 760
+		ProcessDateTime: 2025-05-08 21:29:11
+		ProcessedTime: 0.591857 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:29:11:
+		ImageName: img119.jpg
+		ImageSizeBefore: 49.438477 KB
+		ImageSizeAfter: 110.907227 KB
+		DimensionBefore: 225 x 225
+		DimensionAfter: 337 x 337
+		ProcessDateTime: 2025-05-08 21:29:11
+		ProcessedTime: 0.078823 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:29:20:
+		ImageName: img12.jpg
+		ImageSizeBefore: 3477.868164 KB
+		ImageSizeAfter: 7822.407227 KB
+		DimensionBefore: 1621 x 2197
+		DimensionAfter: 2431 x 3295
+		ProcessDateTime: 2025-05-08 21:29:19
+		ProcessedTime: 5.735221 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:29:23:
+		ImageName: img120.jpg
+		ImageSizeBefore: 1380.859375 KB
+		ImageSizeAfter: 3106.933594 KB
+		DimensionBefore: 1414 x 1000
+		DimensionAfter: 2121 x 1500
+		ProcessDateTime: 2025-05-08 21:29:23
+		ProcessedTime: 2.312784 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:29:27:
+		ImageName: img121.jpg
+		ImageSizeBefore: 1510.742188 KB
+		ImageSizeAfter: 3398.437500 KB
+		DimensionBefore: 1547 x 1000
+		DimensionAfter: 2320 x 1500
+		ProcessDateTime: 2025-05-08 21:29:27
+		ProcessedTime: 2.487150 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:29:28:
+		ImageName: img122.jpg
+		ImageSizeBefore: 339.355469 KB
+		ImageSizeAfter: 763.183594 KB
+		DimensionBefore: 695 x 500
+		DimensionAfter: 1042 x 750
+		ProcessDateTime: 2025-05-08 21:29:28
+		ProcessedTime: 0.555751 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:29:29:
+		ImageName: img123.jpg
+		ImageSizeBefore: 368.336914 KB
+		ImageSizeAfter: 827.848633 KB
+		DimensionBefore: 713 x 529
+		DimensionAfter: 1069 x 793
+		ProcessDateTime: 2025-05-08 21:29:29
+		ProcessedTime: 0.651455 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:29:31:
+		ImageName: img124.jpg
+		ImageSizeBefore: 696.222656 KB
+		ImageSizeAfter: 1566.500977 KB
+		DimensionBefore: 726 x 982
+		DimensionAfter: 1089 x 1473
+		ProcessDateTime: 2025-05-08 21:29:31
+		ProcessedTime: 1.214630 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:29:31:
+		ImageName: img125.jpg
+		ImageSizeBefore: 49.438477 KB
+		ImageSizeAfter: 110.907227 KB
+		DimensionBefore: 225 x 225
+		DimensionAfter: 337 x 337
+		ProcessDateTime: 2025-05-08 21:29:31
+		ProcessedTime: 0.080498 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:29:31:
+		ImageName: img126.jpg
+		ImageSizeBefore: 49.268555 KB
+		ImageSizeAfter: 110.523438 KB
+		DimensionBefore: 201 x 251
+		DimensionAfter: 301 x 376
+		ProcessDateTime: 2025-05-08 21:29:31
+		ProcessedTime: 0.081437 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:29:32:
+		ImageName: img127.jpg
+		ImageSizeBefore: 236.132812 KB
+		ImageSizeAfter: 530.859375 KB
+		DimensionBefore: 403 x 600
+		DimensionAfter: 604 x 900
+		ProcessDateTime: 2025-05-08 21:29:32
+		ProcessedTime: 0.376813 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:29:32:
+		ImageName: img128.jpg
+		ImageSizeBefore: 164.500000 KB
+		ImageSizeAfter: 370.125000 KB
+		DimensionBefore: 256 x 658
+		DimensionAfter: 384 x 987
+		ProcessDateTime: 2025-05-08 21:29:32
+		ProcessedTime: 0.271054 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:29:33:
+		ImageName: img129.jpg
+		ImageSizeBefore: 49.250000 KB
+		ImageSizeAfter: 110.625000 KB
+		DimensionBefore: 256 x 197
+		DimensionAfter: 384 x 295
+		ProcessDateTime: 2025-05-08 21:29:33
+		ProcessedTime: 0.077611 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:29:35:
+		ImageName: img13.jpg
+		ImageSizeBefore: 735.339844 KB
+		ImageSizeAfter: 1654.514648 KB
+		DimensionBefore: 786 x 958
+		DimensionAfter: 1179 x 1437
+		ProcessDateTime: 2025-05-08 21:29:35
+		ProcessedTime: 1.380191 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:29:37:
+		ImageName: img130.jpg
+		ImageSizeBefore: 780.144531 KB
+		ImageSizeAfter: 1754.513672 KB
+		DimensionBefore: 1108 x 721
+		DimensionAfter: 1662 x 1081
+		ProcessDateTime: 2025-05-08 21:29:37
+		ProcessedTime: 1.306836 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:29:37:
+		ImageName: img131.jpg
+		ImageSizeBefore: 49.321289 KB
+		ImageSizeAfter: 110.637695 KB
+		DimensionBefore: 273 x 185
+		DimensionAfter: 409 x 277
+		ProcessDateTime: 2025-05-08 21:29:37
+		ProcessedTime: 0.079345 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:29:42:
+		ImageName: img132.jpg
+		ImageSizeBefore: 1889.062500 KB
+		ImageSizeAfter: 4249.218750 KB
+		DimensionBefore: 1600 x 1209
+		DimensionAfter: 2400 x 1813
+		ProcessDateTime: 2025-05-08 21:29:41
+		ProcessedTime: 3.161610 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:29:42:
+		ImageName: img133.jpg
+		ImageSizeBefore: 49.192383 KB
+		ImageSizeAfter: 110.350586 KB
+		DimensionBefore: 261 x 193
+		DimensionAfter: 391 x 289
+		ProcessDateTime: 2025-05-08 21:29:42
+		ProcessedTime: 0.078495 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:29:42:
+		ImageName: img134.jpg
+		ImageSizeBefore: 49.003906 KB
+		ImageSizeAfter: 110.068359 KB
+		DimensionBefore: 260 x 193
+		DimensionAfter: 390 x 289
+		ProcessDateTime: 2025-05-08 21:29:42
+		ProcessedTime: 0.081203 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:29:42:
+		ImageName: img135.jpg
+		ImageSizeBefore: 49.042969 KB
+		ImageSizeAfter: 110.214844 KB
+		DimensionBefore: 279 x 180
+		DimensionAfter: 418 x 270
+		ProcessDateTime: 2025-05-08 21:29:42
+		ProcessedTime: 0.078179 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:29:42:
+		ImageName: img136.jpg
+		ImageSizeBefore: 49.257812 KB
+		ImageSizeAfter: 110.830078 KB
+		DimensionBefore: 260 x 194
+		DimensionAfter: 390 x 291
+		ProcessDateTime: 2025-05-08 21:29:42
+		ProcessedTime: 0.080144 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:29:43:
+		ImageName: img137.jpg
+		ImageSizeBefore: 39.062500 KB
+		ImageSizeAfter: 87.890625 KB
+		DimensionBefore: 200 x 200
+		DimensionAfter: 300 x 300
+		ProcessDateTime: 2025-05-08 21:29:43
+		ProcessedTime: 0.062526 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:29:43:
+		ImageName: img138.jpg
+		ImageSizeBefore: 49.113281 KB
+		ImageSizeAfter: 110.504883 KB
+		DimensionBefore: 254 x 198
+		DimensionAfter: 381 x 297
+		ProcessDateTime: 2025-05-08 21:29:43
+		ProcessedTime: 0.078030 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:29:43:
+		ImageName: img139.jpg
+		ImageSizeBefore: 49.145508 KB
+		ImageSizeAfter: 110.242188 KB
+		DimensionBefore: 183 x 275
+		DimensionAfter: 274 x 412
+		ProcessDateTime: 2025-05-08 21:29:43
+		ProcessedTime: 0.087975 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:29:46:
+		ImageName: img14.jpg
+		ImageSizeBefore: 1346.679688 KB
+		ImageSizeAfter: 3029.296875 KB
+		DimensionBefore: 1379 x 1000
+		DimensionAfter: 2068 x 1500
+		ProcessDateTime: 2025-05-08 21:29:46
+		ProcessedTime: 2.239489 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:29:47:
+		ImageName: img140.jpg
+		ImageSizeBefore: 64.000000 KB
+		ImageSizeAfter: 144.000000 KB
+		DimensionBefore: 256 x 256
+		DimensionAfter: 384 x 384
+		ProcessDateTime: 2025-05-08 21:29:47
+		ProcessedTime: 0.104456 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:29:47:
+		ImageName: img141.jpg
+		ImageSizeBefore: 49.068359 KB
+		ImageSizeAfter: 110.261719 KB
+		DimensionBefore: 259 x 194
+		DimensionAfter: 388 x 291
+		ProcessDateTime: 2025-05-08 21:29:47
+		ProcessedTime: 0.083041 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:29:47:
+		ImageName: img142.jpg
+		ImageSizeBefore: 49.438477 KB
+		ImageSizeAfter: 110.907227 KB
+		DimensionBefore: 225 x 225
+		DimensionAfter: 337 x 337
+		ProcessDateTime: 2025-05-08 21:29:47
+		ProcessedTime: 0.079402 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:29:47:
+		ImageName: img143.jpg
+		ImageSizeBefore: 49.169922 KB
+		ImageSizeAfter: 110.493164 KB
+		DimensionBefore: 190 x 265
+		DimensionAfter: 285 x 397
+		ProcessDateTime: 2025-05-08 21:29:47
+		ProcessedTime: 0.077207 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:29:52:
+		ImageName: img144.jpg
+		ImageSizeBefore: 2008.000000 KB
+		ImageSizeAfter: 4518.000000 KB
+		DimensionBefore: 1004 x 2048
+		DimensionAfter: 1506 x 3072
+		ProcessDateTime: 2025-05-08 21:29:52
+		ProcessedTime: 3.438333 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:29:52:
+		ImageName: img145.jpg
+		ImageSizeBefore: 80.414062 KB
+		ImageSizeAfter: 180.931641 KB
+		DimensionBefore: 282 x 292
+		DimensionAfter: 423 x 438
+		ProcessDateTime: 2025-05-08 21:29:52
+		ProcessedTime: 0.170107 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:29:54:
+		ImageName: img146.jpg
+		ImageSizeBefore: 478.515625 KB
+		ImageSizeAfter: 1076.660156 KB
+		DimensionBefore: 700 x 700
+		DimensionAfter: 1050 x 1050
+		ProcessDateTime: 2025-05-08 21:29:54
+		ProcessedTime: 0.941840 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:30:03:
+		ImageName: img147.jpg
+		ImageSizeBefore: 2928.802734 KB
+		ImageSizeAfter: 6588.770508 KB
+		DimensionBefore: 2121 x 1414
+		DimensionAfter: 3181 x 2121
+		ProcessDateTime: 2025-05-08 21:30:02
+		ProcessedTime: 5.880463 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:30:08:
+		ImageName: img148.jpg
+		ImageSizeBefore: 1765.882812 KB
+		ImageSizeAfter: 3972.363281 KB
+		DimensionBefore: 1517 x 1192
+		DimensionAfter: 2275 x 1788
+		ProcessDateTime: 2025-05-08 21:30:08
+		ProcessedTime: 3.579696 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:30:12:
+		ImageName: img149.jpg
+		ImageSizeBefore: 1503.906250 KB
+		ImageSizeAfter: 3383.789062 KB
+		DimensionBefore: 1400 x 1100
+		DimensionAfter: 2100 x 1650
+		ProcessDateTime: 2025-05-08 21:30:12
+		ProcessedTime: 2.850756 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:30:13:
+		ImageName: img15.jpg
+		ImageSizeBefore: 391.113281 KB
+		ImageSizeAfter: 879.638672 KB
+		DimensionBefore: 801 x 500
+		DimensionAfter: 1201 x 750
+		ProcessDateTime: 2025-05-08 21:30:13
+		ProcessedTime: 0.701990 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:30:16:
+		ImageName: img150.jpg
+		ImageSizeBefore: 1162.477539 KB
+		ImageSizeAfter: 2613.964844 KB
+		DimensionBefore: 1231 x 967
+		DimensionAfter: 1846 x 1450
+		ProcessDateTime: 2025-05-08 21:30:16
+		ProcessedTime: 2.157927 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:30:17:
+		ImageName: img151.jpg
+		ImageSizeBefore: 243.843750 KB
+		ImageSizeAfter: 548.648438 KB
+		DimensionBefore: 612 x 408
+		DimensionAfter: 918 x 612
+		ProcessDateTime: 2025-05-08 21:30:17
+		ProcessedTime: 0.405591 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:30:18:
+		ImageName: img152.jpg
+		ImageSizeBefore: 205.593750 KB
+		ImageSizeAfter: 462.585938 KB
+		DimensionBefore: 344 x 612
+		DimensionAfter: 516 x 918
+		ProcessDateTime: 2025-05-08 21:30:18
+		ProcessedTime: 0.348767 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:30:21:
+		ImageName: img153.jpg
+		ImageSizeBefore: 1160.156250 KB
+		ImageSizeAfter: 2610.351562 KB
+		DimensionBefore: 1188 x 1000
+		DimensionAfter: 1782 x 1500
+		ProcessDateTime: 2025-05-08 21:30:20
+		ProcessedTime: 2.015216 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:30:21:
+		ImageName: img154.jpg
+		ImageSizeBefore: 100.000000 KB
+		ImageSizeAfter: 225.000000 KB
+		DimensionBefore: 400 x 256
+		DimensionAfter: 600 x 384
+		ProcessDateTime: 2025-05-08 21:30:21
+		ProcessedTime: 0.194496 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:30:21:
+		ImageName: img155.jpg
+		ImageSizeBefore: 49.068359 KB
+		ImageSizeAfter: 110.261719 KB
+		DimensionBefore: 259 x 194
+		DimensionAfter: 388 x 291
+		ProcessDateTime: 2025-05-08 21:30:21
+		ProcessedTime: 0.089014 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:30:23:
+		ImageName: img156.jpg
+		ImageSizeBefore: 768.000000 KB
+		ImageSizeAfter: 1728.000000 KB
+		DimensionBefore: 768 x 1024
+		DimensionAfter: 1152 x 1536
+		ProcessDateTime: 2025-05-08 21:30:23
+		ProcessedTime: 1.324397 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:30:25:
+		ImageName: img157.jpg
+		ImageSizeBefore: 536.262695 KB
+		ImageSizeAfter: 1205.502930 KB
+		DimensionBefore: 797 x 689
+		DimensionAfter: 1195 x 1033
+		ProcessDateTime: 2025-05-08 21:30:25
+		ProcessedTime: 0.952795 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:30:25:
+		ImageName: img158.jpg
+		ImageSizeBefore: 49.438477 KB
+		ImageSizeAfter: 110.907227 KB
+		DimensionBefore: 225 x 225
+		DimensionAfter: 337 x 337
+		ProcessDateTime: 2025-05-08 21:30:25
+		ProcessedTime: 0.090880 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:30:25:
+		ImageName: img159.jpg
+		ImageSizeBefore: 49.268555 KB
+		ImageSizeAfter: 110.523438 KB
+		DimensionBefore: 201 x 251
+		DimensionAfter: 301 x 376
+		ProcessDateTime: 2025-05-08 21:30:25
+		ProcessedTime: 0.088699 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:30:25:
+		ImageName: img16.jpg
+		ImageSizeBefore: 102.880859 KB
+		ImageSizeAfter: 231.225586 KB
+		DimensionBefore: 301 x 350
+		DimensionAfter: 451 x 525
+		ProcessDateTime: 2025-05-08 21:30:25
+		ProcessedTime: 0.178840 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:30:25:
+		ImageName: img160.jpg
+		ImageSizeBefore: 38.188477 KB
+		ImageSizeAfter: 85.629883 KB
+		DimensionBefore: 237 x 165
+		DimensionAfter: 355 x 247
+		ProcessDateTime: 2025-05-08 21:30:25
+		ProcessedTime: 0.073189 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:30:26:
+		ImageName: img161.jpg
+		ImageSizeBefore: 58.242188 KB
+		ImageSizeAfter: 130.839844 KB
+		DimensionBefore: 280 x 213
+		DimensionAfter: 420 x 319
+		ProcessDateTime: 2025-05-08 21:30:26
+		ProcessedTime: 0.116407 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:30:26:
+		ImageName: img162.jpg
+		ImageSizeBefore: 49.216797 KB
+		ImageSizeAfter: 110.572266 KB
+		DimensionBefore: 226 x 223
+		DimensionAfter: 339 x 334
+		ProcessDateTime: 2025-05-08 21:30:26
+		ProcessedTime: 0.100762 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:30:26:
+		ImageName: img163.jpg
+		ImageSizeBefore: 49.199219 KB
+		ImageSizeAfter: 110.537109 KB
+		DimensionBefore: 220 x 229
+		DimensionAfter: 330 x 343
+		ProcessDateTime: 2025-05-08 21:30:26
+		ProcessedTime: 0.092956 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:30:27:
+		ImageName: img164.jpg
+		ImageSizeBefore: 298.828125 KB
+		ImageSizeAfter: 672.363281 KB
+		DimensionBefore: 450 x 680
+		DimensionAfter: 675 x 1020
+		ProcessDateTime: 2025-05-08 21:30:27
+		ProcessedTime: 0.558832 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:30:27:
+		ImageName: img165.jpg
+		ImageSizeBefore: 168.609375 KB
+		ImageSizeAfter: 378.984375 KB
+		DimensionBefore: 327 x 528
+		DimensionAfter: 490 x 792
+		ProcessDateTime: 2025-05-08 21:30:27
+		ProcessedTime: 0.286591 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:30:30:
+		ImageName: img166.jpg
+		ImageSizeBefore: 1185.546875 KB
+		ImageSizeAfter: 2667.480469 KB
+		DimensionBefore: 1214 x 1000
+		DimensionAfter: 1821 x 1500
+		ProcessDateTime: 2025-05-08 21:30:30
+		ProcessedTime: 2.035803 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:30:39:
+		ImageName: img167.jpg
+		ImageSizeBefore: 3352.000000 KB
+		ImageSizeAfter: 7542.000000 KB
+		DimensionBefore: 2048 x 1676
+		DimensionAfter: 3072 x 2514
+		ProcessDateTime: 2025-05-08 21:30:39
+		ProcessedTime: 5.866026 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:30:39:
+		ImageName: img168.jpg
+		ImageSizeBefore: 72.949219 KB
+		ImageSizeAfter: 163.916016 KB
+		DimensionBefore: 300 x 249
+		DimensionAfter: 450 x 373
+		ProcessDateTime: 2025-05-08 21:30:39
+		ProcessedTime: 0.123248 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:30:40:
+		ImageName: img169.jpg
+		ImageSizeBefore: 117.187500 KB
+		ImageSizeAfter: 263.671875 KB
+		DimensionBefore: 400 x 300
+		DimensionAfter: 600 x 450
+		ProcessDateTime: 2025-05-08 21:30:40
+		ProcessedTime: 0.201875 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:30:44:
+		ImageName: img17.jpg
+		ImageSizeBefore: 1380.859375 KB
+		ImageSizeAfter: 3106.933594 KB
+		DimensionBefore: 1414 x 1000
+		DimensionAfter: 2121 x 1500
+		ProcessDateTime: 2025-05-08 21:30:43
+		ProcessedTime: 2.416977 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:30:44:
+		ImageName: img170.jpg
+		ImageSizeBefore: 124.609375 KB
+		ImageSizeAfter: 280.078125 KB
+		DimensionBefore: 400 x 319
+		DimensionAfter: 600 x 478
+		ProcessDateTime: 2025-05-08 21:30:44
+		ProcessedTime: 0.209282 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:30:44:
+		ImageName: img171.jpg
+		ImageSizeBefore: 49.212891 KB
+		ImageSizeAfter: 110.566406 KB
+		DimensionBefore: 227 x 222
+		DimensionAfter: 340 x 333
+		ProcessDateTime: 2025-05-08 21:30:44
+		ProcessedTime: 0.081272 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:30:45:
+		ImageName: img172.jpg
+		ImageSizeBefore: 351.562500 KB
+		ImageSizeAfter: 791.015625 KB
+		DimensionBefore: 600 x 600
+		DimensionAfter: 900 x 900
+		ProcessDateTime: 2025-05-08 21:30:45
+		ProcessedTime: 0.612775 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:30:45:
+		ImageName: img173.jpg
+		ImageSizeBefore: 49.145508 KB
+		ImageSizeAfter: 110.242188 KB
+		DimensionBefore: 183 x 275
+		DimensionAfter: 274 x 412
+		ProcessDateTime: 2025-05-08 21:30:45
+		ProcessedTime: 0.087734 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:30:51:
+		ImageName: img174.jpg
+		ImageSizeBefore: 2276.622070 KB
+		ImageSizeAfter: 5120.151367 KB
+		DimensionBefore: 1693 x 1377
+		DimensionAfter: 2539 x 2065
+		ProcessDateTime: 2025-05-08 21:30:51
+		ProcessedTime: 3.936116 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:30:53:
+		ImageName: img175.jpg
+		ImageSizeBefore: 602.158203 KB
+		ImageSizeAfter: 1354.397461 KB
+		DimensionBefore: 985 x 626
+		DimensionAfter: 1477 x 939
+		ProcessDateTime: 2025-05-08 21:30:53
+		ProcessedTime: 1.037297 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:30:55:
+		ImageName: img176.jpg
+		ImageSizeBefore: 951.855469 KB
+		ImageSizeAfter: 2140.839844 KB
+		DimensionBefore: 855 x 1140
+		DimensionAfter: 1282 x 1710
+		ProcessDateTime: 2025-05-08 21:30:55
+		ProcessedTime: 1.707816 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:30:56:
+		ImageName: img177.jpg
+		ImageSizeBefore: 394.375000 KB
+		ImageSizeAfter: 886.875000 KB
+		DimensionBefore: 631 x 640
+		DimensionAfter: 946 x 960
+		ProcessDateTime: 2025-05-08 21:30:56
+		ProcessedTime: 0.674987 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:30:57:
+		ImageName: img178.jpg
+		ImageSizeBefore: 351.562500 KB
+		ImageSizeAfter: 791.015625 KB
+		DimensionBefore: 600 x 600
+		DimensionAfter: 900 x 900
+		ProcessDateTime: 2025-05-08 21:30:57
+		ProcessedTime: 0.608696 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:31:00:
+		ImageName: img179.jpg
+		ImageSizeBefore: 782.000000 KB
+		ImageSizeAfter: 1759.500000 KB
+		DimensionBefore: 782 x 1024
+		DimensionAfter: 1173 x 1536
+		ProcessDateTime: 2025-05-08 21:30:59
+		ProcessedTime: 1.397782 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:31:00:
+		ImageName: img18.jpg
+		ImageSizeBefore: 49.345703 KB
+		ImageSizeAfter: 110.800781 KB
+		DimensionBefore: 163 x 310
+		DimensionAfter: 244 x 465
+		ProcessDateTime: 2025-05-08 21:31:00
+		ProcessedTime: 0.092049 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:31:00:
+		ImageName: img180.jpg
+		ImageSizeBefore: 253.906250 KB
+		ImageSizeAfter: 571.289062 KB
+		DimensionBefore: 400 x 650
+		DimensionAfter: 600 x 975
+		ProcessDateTime: 2025-05-08 21:31:00
+		ProcessedTime: 0.438792 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:31:02:
+		ImageName: img181.jpg
+		ImageSizeBefore: 563.683594 KB
+		ImageSizeAfter: 1268.288086 KB
+		DimensionBefore: 934 x 618
+		DimensionAfter: 1401 x 927
+		ProcessDateTime: 2025-05-08 21:31:02
+		ProcessedTime: 0.976338 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:31:02:
+		ImageName: img182.jpg
+		ImageSizeBefore: 49.268555 KB
+		ImageSizeAfter: 110.523438 KB
+		DimensionBefore: 251 x 201
+		DimensionAfter: 376 x 301
+		ProcessDateTime: 2025-05-08 21:31:02
+		ProcessedTime: 0.085214 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:31:02:
+		ImageName: img183.jpg
+		ImageSizeBefore: 49.207031 KB
+		ImageSizeAfter: 110.566406 KB
+		DimensionBefore: 247 x 204
+		DimensionAfter: 370 x 306
+		ProcessDateTime: 2025-05-08 21:31:02
+		ProcessedTime: 0.080025 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:31:04:
+		ImageName: img184.jpg
+		ImageSizeBefore: 667.236328 KB
+		ImageSizeAfter: 1500.732422 KB
+		DimensionBefore: 911 x 750
+		DimensionAfter: 1366 x 1125
+		ProcessDateTime: 2025-05-08 21:31:04
+		ProcessedTime: 1.178157 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:31:06:
+		ImageName: img185.jpg
+		ImageSizeBefore: 817.968750 KB
+		ImageSizeAfter: 1840.429688 KB
+		DimensionBefore: 698 x 1200
+		DimensionAfter: 1047 x 1800
+		ProcessDateTime: 2025-05-08 21:31:06
+		ProcessedTime: 1.406849 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:31:07:
+		ImageName: img186.jpg
+		ImageSizeBefore: 325.595703 KB
+		ImageSizeAfter: 732.026367 KB
+		DimensionBefore: 433 x 770
+		DimensionAfter: 649 x 1155
+		ProcessDateTime: 2025-05-08 21:31:07
+		ProcessedTime: 0.604714 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:31:07:
+		ImageName: img187.jpg
+		ImageSizeBefore: 49.273438 KB
+		ImageSizeAfter: 110.865234 KB
+		DimensionBefore: 238 x 212
+		DimensionAfter: 357 x 318
+		ProcessDateTime: 2025-05-08 21:31:07
+		ProcessedTime: 0.094868 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:31:08:
+		ImageName: img188.jpg
+		ImageSizeBefore: 182.617188 KB
+		ImageSizeAfter: 410.888672 KB
+		DimensionBefore: 374 x 500
+		DimensionAfter: 561 x 750
+		ProcessDateTime: 2025-05-08 21:31:08
+		ProcessedTime: 0.323268 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:31:08:
+		ImageName: img189.jpg
+		ImageSizeBefore: 110.250000 KB
+		ImageSizeAfter: 248.062500 KB
+		DimensionBefore: 252 x 448
+		DimensionAfter: 378 x 672
+		ProcessDateTime: 2025-05-08 21:31:08
+		ProcessedTime: 0.187401 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:31:10:
+		ImageName: img19.jpg
+		ImageSizeBefore: 492.187500 KB
+		ImageSizeAfter: 1107.421875 KB
+		DimensionBefore: 560 x 900
+		DimensionAfter: 840 x 1350
+		ProcessDateTime: 2025-05-08 21:31:09
+		ProcessedTime: 0.865194 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:31:13:
+		ImageName: img190.jpg
+		ImageSizeBefore: 1406.250000 KB
+		ImageSizeAfter: 3164.062500 KB
+		DimensionBefore: 1200 x 1200
+		DimensionAfter: 1800 x 1800
+		ProcessDateTime: 2025-05-08 21:31:13
+		ProcessedTime: 2.450165 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:31:13:
+		ImageName: img191.jpg
+		ImageSizeBefore: 49.232422 KB
+		ImageSizeAfter: 110.639648 KB
+		DimensionBefore: 277 x 182
+		DimensionAfter: 415 x 273
+		ProcessDateTime: 2025-05-08 21:31:13
+		ProcessedTime: 0.084873 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:31:14:
+		ImageName: img192.jpg
+		ImageSizeBefore: 174.726562 KB
+		ImageSizeAfter: 392.765625 KB
+		DimensionBefore: 355 x 504
+		DimensionAfter: 532 x 756
+		ProcessDateTime: 2025-05-08 21:31:14
+		ProcessedTime: 0.296136 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:31:15:
+		ImageName: img193.jpg
+		ImageSizeBefore: 510.597656 KB
+		ImageSizeAfter: 1148.296875 KB
+		DimensionBefore: 748 x 699
+		DimensionAfter: 1122 x 1048
+		ProcessDateTime: 2025-05-08 21:31:15
+		ProcessedTime: 0.906482 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:31:16:
+		ImageName: img194.jpg
+		ImageSizeBefore: 404.687500 KB
+		ImageSizeAfter: 910.546875 KB
+		DimensionBefore: 592 x 700
+		DimensionAfter: 888 x 1050
+		ProcessDateTime: 2025-05-08 21:31:16
+		ProcessedTime: 0.689602 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:31:17:
+		ImageName: img195.jpg
+		ImageSizeBefore: 279.597656 KB
+		ImageSizeAfter: 629.094727 KB
+		DimensionBefore: 482 x 594
+		DimensionAfter: 723 x 891
+		ProcessDateTime: 2025-05-08 21:31:17
+		ProcessedTime: 0.473734 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:31:18:
+		ImageName: img196.jpg
+		ImageSizeBefore: 161.718750 KB
+		ImageSizeAfter: 363.515625 KB
+		DimensionBefore: 345 x 480
+		DimensionAfter: 517 x 720
+		ProcessDateTime: 2025-05-08 21:31:18
+		ProcessedTime: 0.284965 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:31:18:
+		ImageName: img197.jpg
+		ImageSizeBefore: 147.500000 KB
+		ImageSizeAfter: 331.500000 KB
+		DimensionBefore: 295 x 512
+		DimensionAfter: 442 x 768
+		ProcessDateTime: 2025-05-08 21:31:18
+		ProcessedTime: 0.247414 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:31:20:
+		ImageName: img198.jpg
+		ImageSizeBefore: 898.750000 KB
+		ImageSizeAfter: 2021.250000 KB
+		DimensionBefore: 1280 x 719
+		DimensionAfter: 1920 x 1078
+		ProcessDateTime: 2025-05-08 21:31:20
+		ProcessedTime: 1.553945 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:31:21:
+		ImageName: img199.jpg
+		ImageSizeBefore: 49.218750 KB
+		ImageSizeAfter: 110.742188 KB
+		DimensionBefore: 168 x 300
+		DimensionAfter: 252 x 450
+		ProcessDateTime: 2025-05-08 21:31:21
+		ProcessedTime: 0.080512 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:31:23:
+		ImageName: img2.jpg
+		ImageSizeBefore: 737.109375 KB
+		ImageSizeAfter: 1657.617188 KB
+		DimensionBefore: 629 x 1200
+		DimensionAfter: 943 x 1800
+		ProcessDateTime: 2025-05-08 21:31:22
+		ProcessedTime: 1.270108 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:31:25:
+		ImageName: img20.jpg
+		ImageSizeBefore: 900.000000 KB
+		ImageSizeAfter: 2025.000000 KB
+		DimensionBefore: 720 x 1280
+		DimensionAfter: 1080 x 1920
+		ProcessDateTime: 2025-05-08 21:31:25
+		ProcessedTime: 1.555579 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:31:26:
+		ImageName: img200.jpg
+		ImageSizeBefore: 299.367188 KB
+		ImageSizeAfter: 673.576172 KB
+		DimensionBefore: 482 x 636
+		DimensionAfter: 723 x 954
+		ProcessDateTime: 2025-05-08 21:31:26
+		ProcessedTime: 0.539994 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:31:26:
+		ImageName: img21.jpg
+		ImageSizeBefore: 49.438477 KB
+		ImageSizeAfter: 110.907227 KB
+		DimensionBefore: 225 x 225
+		DimensionAfter: 337 x 337
+		ProcessDateTime: 2025-05-08 21:31:26
+		ProcessedTime: 0.082342 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:31:26:
+		ImageName: img22.jpg
+		ImageSizeBefore: 49.148438 KB
+		ImageSizeAfter: 110.425781 KB
+		DimensionBefore: 233 x 216
+		DimensionAfter: 349 x 324
+		ProcessDateTime: 2025-05-08 21:31:26
+		ProcessedTime: 0.087437 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:31:26:
+		ImageName: img23.jpg
+		ImageSizeBefore: 96.566406 KB
+		ImageSizeAfter: 217.101562 KB
+		DimensionBefore: 419 x 236
+		DimensionAfter: 628 x 354
+		ProcessDateTime: 2025-05-08 21:31:26
+		ProcessedTime: 0.165075 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:31:27:
+		ImageName: img24.jpg
+		ImageSizeBefore: 294.179688 KB
+		ImageSizeAfter: 661.406250 KB
+		DimensionBefore: 443 x 680
+		DimensionAfter: 664 x 1020
+		ProcessDateTime: 2025-05-08 21:31:27
+		ProcessedTime: 0.496730 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:31:28:
+		ImageName: img25.jpg
+		ImageSizeBefore: 142.000000 KB
+		ImageSizeAfter: 319.500000 KB
+		DimensionBefore: 284 x 512
+		DimensionAfter: 426 x 768
+		ProcessDateTime: 2025-05-08 21:31:28
+		ProcessedTime: 0.263700 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:31:28:
+		ImageName: img26.jpg
+		ImageSizeBefore: 87.656250 KB
+		ImageSizeAfter: 197.226562 KB
+		DimensionBefore: 240 x 374
+		DimensionAfter: 360 x 561
+		ProcessDateTime: 2025-05-08 21:31:28
+		ProcessedTime: 0.145335 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:31:29:
+		ImageName: img27.jpg
+		ImageSizeBefore: 523.265625 KB
+		ImageSizeAfter: 1176.632812 KB
+		DimensionBefore: 549 x 976
+		DimensionAfter: 823 x 1464
+		ProcessDateTime: 2025-05-08 21:31:29
+		ProcessedTime: 0.917029 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:31:31:
+		ImageName: img28.jpg
+		ImageSizeBefore: 474.580078 KB
+		ImageSizeAfter: 1067.378906 KB
+		DimensionBefore: 835 x 582
+		DimensionAfter: 1252 x 873
+		ProcessDateTime: 2025-05-08 21:31:31
+		ProcessedTime: 0.837279 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:31:32:
+		ImageName: img29.jpg
+		ImageSizeBefore: 629.589844 KB
+		ImageSizeAfter: 1416.064453 KB
+		DimensionBefore: 921 x 700
+		DimensionAfter: 1381 x 1050
+		ProcessDateTime: 2025-05-08 21:31:32
+		ProcessedTime: 1.094378 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:31:34:
+		ImageName: img3.jpg
+		ImageSizeBefore: 694.000000 KB
+		ImageSizeAfter: 1561.500000 KB
+		DimensionBefore: 1024 x 694
+		DimensionAfter: 1536 x 1041
+		ProcessDateTime: 2025-05-08 21:31:34
+		ProcessedTime: 1.223764 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:31:35:
+		ImageName: img30.jpg
+		ImageSizeBefore: 279.526367 KB
+		ImageSizeAfter: 628.134766 KB
+		DimensionBefore: 655 x 437
+		DimensionAfter: 982 x 655
+		ProcessDateTime: 2025-05-08 21:31:35
+		ProcessedTime: 0.483024 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:31:35:
+		ImageName: img31.jpg
+		ImageSizeBefore: 49.218750 KB
+		ImageSizeAfter: 110.531250 KB
+		DimensionBefore: 288 x 175
+		DimensionAfter: 432 x 262
+		ProcessDateTime: 2025-05-08 21:31:35
+		ProcessedTime: 0.082728 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:31:36:
+		ImageName: img32.jpg
+		ImageSizeBefore: 312.210938 KB
+		ImageSizeAfter: 702.474609 KB
+		DimensionBefore: 692 x 462
+		DimensionAfter: 1038 x 693
+		ProcessDateTime: 2025-05-08 21:31:36
+		ProcessedTime: 0.577890 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:31:36:
+		ImageName: img33.jpg
+		ImageSizeBefore: 49.242188 KB
+		ImageSizeAfter: 110.601562 KB
+		DimensionBefore: 264 x 191
+		DimensionAfter: 396 x 286
+		ProcessDateTime: 2025-05-08 21:31:36
+		ProcessedTime: 0.081325 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:31:37:
+		ImageName: img34.jpg
+		ImageSizeBefore: 127.476562 KB
+		ImageSizeAfter: 286.822266 KB
+		DimensionBefore: 444 x 294
+		DimensionAfter: 666 x 441
+		ProcessDateTime: 2025-05-08 21:31:37
+		ProcessedTime: 0.220504 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:31:37:
+		ImageName: img35.jpg
+		ImageSizeBefore: 49.355469 KB
+		ImageSizeAfter: 111.049805 KB
+		DimensionBefore: 266 x 190
+		DimensionAfter: 399 x 285
+		ProcessDateTime: 2025-05-08 21:31:37
+		ProcessedTime: 0.081483 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:31:37:
+		ImageName: img36.jpg
+		ImageSizeBefore: 49.234375 KB
+		ImageSizeAfter: 110.777344 KB
+		DimensionBefore: 274 x 184
+		DimensionAfter: 411 x 276
+		ProcessDateTime: 2025-05-08 21:31:37
+		ProcessedTime: 0.088478 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:31:39:
+		ImageName: img37.jpg
+		ImageSizeBefore: 861.123047 KB
+		ImageSizeAfter: 1936.655273 KB
+		DimensionBefore: 1190 x 741
+		DimensionAfter: 1785 x 1111
+		ProcessDateTime: 2025-05-08 21:31:39
+		ProcessedTime: 1.611952 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:31:41:
+		ImageName: img38.jpg
+		ImageSizeBefore: 692.000000 KB
+		ImageSizeAfter: 1557.000000 KB
+		DimensionBefore: 1024 x 692
+		DimensionAfter: 1536 x 1038
+		ProcessDateTime: 2025-05-08 21:31:41
+		ProcessedTime: 1.160850 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:31:52:
+		ImageName: img39.jpg
+		ImageSizeBefore: 4113.921875 KB
+		ImageSizeAfter: 9256.324219 KB
+		DimensionBefore: 2594 x 1624
+		DimensionAfter: 3891 x 2436
+		ProcessDateTime: 2025-05-08 21:31:51
+		ProcessedTime: 7.007798 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:31:53:
+		ImageName: img4.jpg
+		ImageSizeBefore: 182.625000 KB
+		ImageSizeAfter: 410.625000 KB
+		DimensionBefore: 487 x 384
+		DimensionAfter: 730 x 576
+		ProcessDateTime: 2025-05-08 21:31:53
+		ProcessedTime: 0.369691 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:31:53:
+		ImageName: img40.jpg
+		ImageSizeBefore: 234.375000 KB
+		ImageSizeAfter: 527.343750 KB
+		DimensionBefore: 600 x 400
+		DimensionAfter: 900 x 600
+		ProcessDateTime: 2025-05-08 21:31:53
+		ProcessedTime: 0.457902 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:31:54:
+		ImageName: img41.jpg
+		ImageSizeBefore: 169.189453 KB
+		ImageSizeAfter: 380.419922 KB
+		DimensionBefore: 495 x 350
+		DimensionAfter: 742 x 525
+		ProcessDateTime: 2025-05-08 21:31:54
+		ProcessedTime: 0.338791 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:32:01:
+		ImageName: img42.jpg
+		ImageSizeBefore: 2296.875000 KB
+		ImageSizeAfter: 5167.968750 KB
+		DimensionBefore: 2000 x 1176
+		DimensionAfter: 3000 x 1764
+		ProcessDateTime: 2025-05-08 21:32:00
+		ProcessedTime: 4.460274 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:32:02:
+		ImageName: img43.jpg
+		ImageSizeBefore: 277.568359 KB
+		ImageSizeAfter: 624.213867 KB
+		DimensionBefore: 661 x 430
+		DimensionAfter: 991 x 645
+		ProcessDateTime: 2025-05-08 21:32:01
+		ProcessedTime: 0.523865 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:32:02:
+		ImageName: img44.jpg
+		ImageSizeBefore: 49.089844 KB
+		ImageSizeAfter: 110.244141 KB
+		DimensionBefore: 284 x 177
+		DimensionAfter: 426 x 265
+		ProcessDateTime: 2025-05-08 21:32:02
+		ProcessedTime: 0.082878 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:32:02:
+		ImageName: img45.jpg
+		ImageSizeBefore: 80.781250 KB
+		ImageSizeAfter: 181.757812 KB
+		DimensionBefore: 376 x 220
+		DimensionAfter: 564 x 330
+		ProcessDateTime: 2025-05-08 21:32:02
+		ProcessedTime: 0.166547 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:32:02:
+		ImageName: img46.jpg
+		ImageSizeBefore: 49.047852 KB
+		ImageSizeAfter: 110.019531 KB
+		DimensionBefore: 287 x 175
+		DimensionAfter: 430 x 262
+		ProcessDateTime: 2025-05-08 21:32:02
+		ProcessedTime: 0.094098 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:32:03:
+		ImageName: img47.jpg
+		ImageSizeBefore: 325.595703 KB
+		ImageSizeAfter: 732.026367 KB
+		DimensionBefore: 433 x 770
+		DimensionAfter: 649 x 1155
+		ProcessDateTime: 2025-05-08 21:32:03
+		ProcessedTime: 0.618583 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:32:04:
+		ImageName: img48.jpg
+		ImageSizeBefore: 114.855469 KB
+		ImageSizeAfter: 258.134766 KB
+		DimensionBefore: 396 x 297
+		DimensionAfter: 594 x 445
+		ProcessDateTime: 2025-05-08 21:32:04
+		ProcessedTime: 0.216081 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:32:04:
+		ImageName: img49.jpg
+		ImageSizeBefore: 169.335938 KB
+		ImageSizeAfter: 381.005859 KB
+		DimensionBefore: 340 x 510
+		DimensionAfter: 510 x 765
+		ProcessDateTime: 2025-05-08 21:32:04
+		ProcessedTime: 0.325023 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:32:05:
+		ImageName: img5.jpg
+		ImageSizeBefore: 339.355469 KB
+		ImageSizeAfter: 763.183594 KB
+		DimensionBefore: 695 x 500
+		DimensionAfter: 1042 x 750
+		ProcessDateTime: 2025-05-08 21:32:05
+		ProcessedTime: 0.659880 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:32:27:
+		ImageName: img50.jpg
+		ImageSizeBefore: 8060.407227 KB
+		ImageSizeAfter: 18131.535156 KB
+		DimensionBefore: 2159 x 3823
+		DimensionAfter: 3238 x 5734
+		ProcessDateTime: 2025-05-08 21:32:25
+		ProcessedTime: 14.751928 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:32:29:
+		ImageName: img51.jpg
+		ImageSizeBefore: 900.000000 KB
+		ImageSizeAfter: 2025.000000 KB
+		DimensionBefore: 720 x 1280
+		DimensionAfter: 1080 x 1920
+		ProcessDateTime: 2025-05-08 21:32:29
+		ProcessedTime: 1.614260 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:32:30:
+		ImageName: img52.jpg
+		ImageSizeBefore: 254.296875 KB
+		ImageSizeAfter: 572.167969 KB
+		DimensionBefore: 372 x 700
+		DimensionAfter: 558 x 1050
+		ProcessDateTime: 2025-05-08 21:32:30
+		ProcessedTime: 0.429230 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:32:30:
+		ImageName: img53.jpg
+		ImageSizeBefore: 158.203125 KB
+		ImageSizeAfter: 355.957031 KB
+		DimensionBefore: 450 x 360
+		DimensionAfter: 675 x 540
+		ProcessDateTime: 2025-05-08 21:32:30
+		ProcessedTime: 0.299897 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:32:31:
+		ImageName: img54.jpg
+		ImageSizeBefore: 180.425781 KB
+		ImageSizeAfter: 405.958008 KB
+		DimensionBefore: 374 x 494
+		DimensionAfter: 561 x 741
+		ProcessDateTime: 2025-05-08 21:32:31
+		ProcessedTime: 0.337402 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:32:46:
+		ImageName: img55.jpg
+		ImageSizeBefore: 5859.375000 KB
+		ImageSizeAfter: 13183.593750 KB
+		DimensionBefore: 3000 x 2000
+		DimensionAfter: 4500 x 3000
+		ProcessDateTime: 2025-05-08 21:32:45
+		ProcessedTime: 10.192922 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:32:54:
+		ImageName: img56.jpg
+		ImageSizeBefore: 3072.000000 KB
+		ImageSizeAfter: 6912.000000 KB
+		DimensionBefore: 2048 x 1536
+		DimensionAfter: 3072 x 2304
+		ProcessDateTime: 2025-05-08 21:32:54
+		ProcessedTime: 5.319428 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:32:55:
+		ImageName: img57.jpg
+		ImageSizeBefore: 112.109375 KB
+		ImageSizeAfter: 251.953125 KB
+		DimensionBefore: 287 x 400
+		DimensionAfter: 430 x 600
+		ProcessDateTime: 2025-05-08 21:32:55
+		ProcessedTime: 0.210404 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:32:55:
+		ImageName: img58.jpg
+		ImageSizeBefore: 183.105469 KB
+		ImageSizeAfter: 411.621094 KB
+		DimensionBefore: 375 x 500
+		DimensionAfter: 562 x 750
+		ProcessDateTime: 2025-05-08 21:32:55
+		ProcessedTime: 0.388026 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:32:59:
+		ImageName: img59.jpg
+		ImageSizeBefore: 1550.718750 KB
+		ImageSizeAfter: 3489.117188 KB
+		DimensionBefore: 1428 x 1112
+		DimensionAfter: 2142 x 1668
+		ProcessDateTime: 2025-05-08 21:32:59
+		ProcessedTime: 2.651115 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:33:00:
+		ImageName: img6.jpg
+		ImageSizeBefore: 49.224609 KB
+		ImageSizeAfter: 110.619141 KB
+		DimensionBefore: 186 x 271
+		DimensionAfter: 279 x 406
+		ProcessDateTime: 2025-05-08 21:33:00
+		ProcessedTime: 0.086336 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:33:00:
+		ImageName: img60.jpg
+		ImageSizeBefore: 105.859375 KB
+		ImageSizeAfter: 237.890625 KB
+		DimensionBefore: 271 x 400
+		DimensionAfter: 406 x 600
+		ProcessDateTime: 2025-05-08 21:33:00
+		ProcessedTime: 0.186757 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:33:01:
+		ImageName: img61.jpg
+		ImageSizeBefore: 506.250000 KB
+		ImageSizeAfter: 1139.062500 KB
+		DimensionBefore: 720 x 720
+		DimensionAfter: 1080 x 1080
+		ProcessDateTime: 2025-05-08 21:33:01
+		ProcessedTime: 0.890936 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:33:12:
+		ImageName: img62.jpg
+		ImageSizeBefore: 4172.500000 KB
+		ImageSizeAfter: 9386.250000 KB
+		DimensionBefore: 2560 x 1669
+		DimensionAfter: 3840 x 2503
+		ProcessDateTime: 2025-05-08 21:33:11
+		ProcessedTime: 7.275835 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:33:13:
+		ImageName: img63.jpg
+		ImageSizeBefore: 201.660156 KB
+		ImageSizeAfter: 453.735352 KB
+		DimensionBefore: 350 x 590
+		DimensionAfter: 525 x 885
+		ProcessDateTime: 2025-05-08 21:33:13
+		ProcessedTime: 0.336302 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:33:13:
+		ImageName: img64.jpg
+		ImageSizeBefore: 156.250000 KB
+		ImageSizeAfter: 351.562500 KB
+		DimensionBefore: 400 x 400
+		DimensionAfter: 600 x 600
+		ProcessDateTime: 2025-05-08 21:33:13
+		ProcessedTime: 0.265390 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:33:13:
+		ImageName: img65.jpg
+		ImageSizeBefore: 78.632812 KB
+		ImageSizeAfter: 176.923828 KB
+		DimensionBefore: 330 x 244
+		DimensionAfter: 495 x 366
+		ProcessDateTime: 2025-05-08 21:33:13
+		ProcessedTime: 0.139475 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:33:14:
+		ImageName: img66.jpg
+		ImageSizeBefore: 49.324219 KB
+		ImageSizeAfter: 110.777344 KB
+		DimensionBefore: 183 x 276
+		DimensionAfter: 274 x 414
+		ProcessDateTime: 2025-05-08 21:33:13
+		ProcessedTime: 0.088940 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:33:15:
+		ImageName: img67.jpg
+		ImageSizeBefore: 667.724609 KB
+		ImageSizeAfter: 1501.579102 KB
+		DimensionBefore: 1094 x 625
+		DimensionAfter: 1641 x 937
+		ProcessDateTime: 2025-05-08 21:33:15
+		ProcessedTime: 1.163938 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:33:16:
+		ImageName: img68.jpg
+		ImageSizeBefore: 265.625000 KB
+		ImageSizeAfter: 597.187500 KB
+		DimensionBefore: 425 x 640
+		DimensionAfter: 637 x 960
+		ProcessDateTime: 2025-05-08 21:33:16
+		ProcessedTime: 0.453474 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:33:16:
+		ImageName: img69.jpg
+		ImageSizeBefore: 60.644531 KB
+		ImageSizeAfter: 136.230469 KB
+		DimensionBefore: 207 x 300
+		DimensionAfter: 310 x 450
+		ProcessDateTime: 2025-05-08 21:33:16
+		ProcessedTime: 0.110018 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:33:17:
+		ImageName: img7.jpg
+		ImageSizeBefore: 367.675781 KB
+		ImageSizeAfter: 826.904297 KB
+		DimensionBefore: 753 x 500
+		DimensionAfter: 1129 x 750
+		ProcessDateTime: 2025-05-08 21:33:17
+		ProcessedTime: 0.622245 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:33:18:
+		ImageName: img70.jpg
+		ImageSizeBefore: 220.468750 KB
+		ImageSizeAfter: 495.656250 KB
+		DimensionBefore: 544 x 415
+		DimensionAfter: 816 x 622
+		ProcessDateTime: 2025-05-08 21:33:18
+		ProcessedTime: 0.370141 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:33:18:
+		ImageName: img71.jpg
+		ImageSizeBefore: 68.359375 KB
+		ImageSizeAfter: 153.808594 KB
+		DimensionBefore: 200 x 350
+		DimensionAfter: 300 x 525
+		ProcessDateTime: 2025-05-08 21:33:18
+		ProcessedTime: 0.118603 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:33:19:
+		ImageName: img72.jpg
+		ImageSizeBefore: 317.285156 KB
+		ImageSizeAfter: 713.891602 KB
+		DimensionBefore: 570 x 570
+		DimensionAfter: 855 x 855
+		ProcessDateTime: 2025-05-08 21:33:19
+		ProcessedTime: 0.574498 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:33:20:
+		ImageName: img73.jpg
+		ImageSizeBefore: 495.625000 KB
+		ImageSizeAfter: 1114.687500 KB
+		DimensionBefore: 793 x 640
+		DimensionAfter: 1189 x 960
+		ProcessDateTime: 2025-05-08 21:33:20
+		ProcessedTime: 0.828188 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:33:21:
+		ImageName: img74.jpg
+		ImageSizeBefore: 83.890625 KB
+		ImageSizeAfter: 188.753906 KB
+		DimensionBefore: 364 x 236
+		DimensionAfter: 546 x 354
+		ProcessDateTime: 2025-05-08 21:33:20
+		ProcessedTime: 0.182251 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:33:21:
+		ImageName: img75.jpg
+		ImageSizeBefore: 272.460938 KB
+		ImageSizeAfter: 612.597656 KB
+		DimensionBefore: 465 x 600
+		DimensionAfter: 697 x 900
+		ProcessDateTime: 2025-05-08 21:33:21
+		ProcessedTime: 0.506905 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:33:21:
+		ImageName: img76.jpg
+		ImageSizeBefore: 49.216797 KB
+		ImageSizeAfter: 110.572266 KB
+		DimensionBefore: 223 x 226
+		DimensionAfter: 334 x 339
+		ProcessDateTime: 2025-05-08 21:33:21
+		ProcessedTime: 0.082880 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:33:22:
+		ImageName: img77.jpg
+		ImageSizeBefore: 49.068359 KB
+		ImageSizeAfter: 110.261719 KB
+		DimensionBefore: 194 x 259
+		DimensionAfter: 291 x 388
+		ProcessDateTime: 2025-05-08 21:33:22
+		ProcessedTime: 0.083584 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:33:22:
+		ImageName: img78.jpg
+		ImageSizeBefore: 134.530273 KB
+		ImageSizeAfter: 302.148438 KB
+		DimensionBefore: 397 x 347
+		DimensionAfter: 595 x 520
+		ProcessDateTime: 2025-05-08 21:33:22
+		ProcessedTime: 0.231566 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:33:22:
+		ImageName: img79.jpg
+		ImageSizeBefore: 49.218750 KB
+		ImageSizeAfter: 110.742188 KB
+		DimensionBefore: 240 x 210
+		DimensionAfter: 360 x 315
+		ProcessDateTime: 2025-05-08 21:33:22
+		ProcessedTime: 0.082330 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:33:23:
+		ImageName: img8.jpg
+		ImageSizeBefore: 198.730469 KB
+		ImageSizeAfter: 447.143555 KB
+		DimensionBefore: 550 x 370
+		DimensionAfter: 825 x 555
+		ProcessDateTime: 2025-05-08 21:33:23
+		ProcessedTime: 0.404671 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:33:25:
+		ImageName: img80.jpg
+		ImageSizeBefore: 628.417969 KB
+		ImageSizeAfter: 1413.134766 KB
+		DimensionBefore: 585 x 1100
+		DimensionAfter: 877 x 1650
+		ProcessDateTime: 2025-05-08 21:33:25
+		ProcessedTime: 1.163752 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:33:26:
+		ImageName: img81.jpg
+		ImageSizeBefore: 620.625000 KB
+		ImageSizeAfter: 1396.406250 KB
+		DimensionBefore: 662 x 960
+		DimensionAfter: 993 x 1440
+		ProcessDateTime: 2025-05-08 21:33:26
+		ProcessedTime: 1.120886 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:33:27:
+		ImageName: img82.jpg
+		ImageSizeBefore: 61.044922 KB
+		ImageSizeAfter: 137.156250 KB
+		DimensionBefore: 266 x 235
+		DimensionAfter: 399 x 352
+		ProcessDateTime: 2025-05-08 21:33:27
+		ProcessedTime: 0.104424 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:33:27:
+		ImageName: img83.jpg
+		ImageSizeBefore: 79.742188 KB
+		ImageSizeAfter: 179.419922 KB
+		DimensionBefore: 346 x 236
+		DimensionAfter: 519 x 354
+		ProcessDateTime: 2025-05-08 21:33:27
+		ProcessedTime: 0.144432 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:33:27:
+		ImageName: img84.jpg
+		ImageSizeBefore: 49.191406 KB
+		ImageSizeAfter: 110.537109 KB
+		DimensionBefore: 196 x 257
+		DimensionAfter: 294 x 385
+		ProcessDateTime: 2025-05-08 21:33:27
+		ProcessedTime: 0.084916 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:33:29:
+		ImageName: img85.jpg
+		ImageSizeBefore: 800.000000 KB
+		ImageSizeAfter: 1800.000000 KB
+		DimensionBefore: 640 x 1280
+		DimensionAfter: 960 x 1920
+		ProcessDateTime: 2025-05-08 21:33:29
+		ProcessedTime: 1.428754 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:33:30:
+		ImageName: img86.jpg
+		ImageSizeBefore: 255.625000 KB
+		ImageSizeAfter: 574.687500 KB
+		DimensionBefore: 640 x 409
+		DimensionAfter: 960 x 613
+		ProcessDateTime: 2025-05-08 21:33:30
+		ProcessedTime: 0.453718 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:33:31:
+		ImageName: img87.jpg
+		ImageSizeBefore: 328.677734 KB
+		ImageSizeAfter: 739.051758 KB
+		DimensionBefore: 646 x 521
+		DimensionAfter: 969 x 781
+		ProcessDateTime: 2025-05-08 21:33:31
+		ProcessedTime: 0.577364 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:33:32:
+		ImageName: img88.jpg
+		ImageSizeBefore: 317.500000 KB
+		ImageSizeAfter: 714.375000 KB
+		DimensionBefore: 640 x 508
+		DimensionAfter: 960 x 762
+		ProcessDateTime: 2025-05-08 21:33:32
+		ProcessedTime: 0.560747 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:33:32:
+		ImageName: img89.jpg
+		ImageSizeBefore: 203.125000 KB
+		ImageSizeAfter: 457.031250 KB
+		DimensionBefore: 416 x 500
+		DimensionAfter: 624 x 750
+		ProcessDateTime: 2025-05-08 21:33:32
+		ProcessedTime: 0.358271 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:33:32:
+		ImageName: img9.jpg
+		ImageSizeBefore: 58.007812 KB
+		ImageSizeAfter: 130.517578 KB
+		DimensionBefore: 300 x 198
+		DimensionAfter: 450 x 297
+		ProcessDateTime: 2025-05-08 21:33:32
+		ProcessedTime: 0.102946 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:33:34:
+		ImageName: img90.jpg
+		ImageSizeBefore: 511.523438 KB
+		ImageSizeAfter: 1150.488281 KB
+		DimensionBefore: 873 x 600
+		DimensionAfter: 1309 x 900
+		ProcessDateTime: 2025-05-08 21:33:34
+		ProcessedTime: 0.867729 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:33:34:
+		ImageName: img91.jpg
+		ImageSizeBefore: 87.578125 KB
+		ImageSizeAfter: 197.050781 KB
+		DimensionBefore: 380 x 236
+		DimensionAfter: 570 x 354
+		ProcessDateTime: 2025-05-08 21:33:34
+		ProcessedTime: 0.147636 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:33:34:
+		ImageName: img92.jpg
+		ImageSizeBefore: 49.125000 KB
+		ImageSizeAfter: 110.531250 KB
+		DimensionBefore: 262 x 192
+		DimensionAfter: 393 x 288
+		ProcessDateTime: 2025-05-08 21:33:34
+		ProcessedTime: 0.087872 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:33:36:
+		ImageName: img93.jpg
+		ImageSizeBefore: 666.000000 KB
+		ImageSizeAfter: 1498.500000 KB
+		DimensionBefore: 1024 x 666
+		DimensionAfter: 1536 x 999
+		ProcessDateTime: 2025-05-08 21:33:36
+		ProcessedTime: 1.194109 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:33:40:
+		ImageName: img94.jpg
+		ImageSizeBefore: 1294.863281 KB
+		ImageSizeAfter: 2912.724609 KB
+		DimensionBefore: 1353 x 980
+		DimensionAfter: 2029 x 1470
+		ProcessDateTime: 2025-05-08 21:33:39
+		ProcessedTime: 2.200308 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:33:41:
+		ImageName: img95.jpg
+		ImageSizeBefore: 391.113281 KB
+		ImageSizeAfter: 879.638672 KB
+		DimensionBefore: 500 x 801
+		DimensionAfter: 750 x 1201
+		ProcessDateTime: 2025-05-08 21:33:40
+		ProcessedTime: 0.668874 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:33:43:
+		ImageName: img96.jpg
+		ImageSizeBefore: 900.000000 KB
+		ImageSizeAfter: 2025.000000 KB
+		DimensionBefore: 720 x 1280
+		DimensionAfter: 1080 x 1920
+		ProcessDateTime: 2025-05-08 21:33:43
+		ProcessedTime: 1.527068 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:33:44:
+		ImageName: img97.jpg
+		ImageSizeBefore: 309.765625 KB
+		ImageSizeAfter: 696.972656 KB
+		DimensionBefore: 488 x 650
+		DimensionAfter: 732 x 975
+		ProcessDateTime: 2025-05-08 21:33:44
+		ProcessedTime: 0.533245 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:33:45:
+		ImageName: img98.jpg
+		ImageSizeBefore: 554.687500 KB
+		ImageSizeAfter: 1248.046875 KB
+		DimensionBefore: 710 x 800
+		DimensionAfter: 1065 x 1200
+		ProcessDateTime: 2025-05-08 21:33:45
+		ProcessedTime: 1.083425 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:33:46:
+		ImageName: img99.jpg
+		ImageSizeBefore: 187.011719 KB
+		ImageSizeAfter: 420.410156 KB
+		DimensionBefore: 500 x 383
+		DimensionAfter: 750 x 574
+		ProcessDateTime: 2025-05-08 21:33:46
+		ProcessedTime: 0.334518 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000
+
+2025-05-08 21:34:32:
+		ImageName: pexels-nout-gons-80280-378570.jpg
+		ImageSizeBefore: 16163.343750 KB
+		ImageSizeAfter: 36363.796875 KB
+		DimensionBefore: 3253 x 5088
+		DimensionAfter: 4879 x 7632
+		ProcessDateTime: 2025-05-08 21:34:29
+		ProcessedTime: 31.022468 s
+		ScaleFactor: 1.500000
+		SharpenLevel: 2.000000

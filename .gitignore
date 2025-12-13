@@ -1,0 +1,17 @@
+# Visual Studio Project Files to Ignore
+
+# Ignore the main hidden VS folder
+.vs/
+
+# Ignore compiled outputs
+*.exe
+*.dll
+
+# Ignore object files and dependency folders
+*.obj
+Debug/
+Release/
+x64/
+
+# Large temporary files
+*.ipch

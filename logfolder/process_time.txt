@@ -1,0 +1,2620 @@
+
+DateTime 2025-04-27 19:46:56: 
+		Processing Method : OpenMP
+Process Time Taken: 52.9499 seconds
+
+DateTime 2025-04-27 20:40:31: 
+		Processing Method : Cuda
+Process Time Taken: 87.7434 seconds
+
+DateTime 2025-04-27 20:43:14: 
+		Processing Method : Cuda
+Process Time Taken: 86.9646 seconds
+
+DateTime 2025-04-27 20:49:28: 
+		Processing Method : Cuda
+Process Time Taken: 95.9421 seconds
+
+DateTime 2025-04-27 20:54:21: 
+		Processing Method : OpenMP
+Process Time Taken: 58.653 seconds
+
+DateTime 2025-04-27 21:07:16: 
+		Processing Method : OpenMP
+Process Time Taken: 33.1144 seconds
+
+DateTime 2025-04-27 21:16:48: 
+		Processing Method : OpenMP
+Process Time Taken: 58.2231 seconds
+
+DateTime 2025-04-27 21:33:54: 
+		Processing Method : OpenMP
+Process Time Taken: 30.6291 seconds
+
+DateTime 2025-04-27 21:46:49: 
+		Processing Method : Cuda
+Process Time Taken: 123.654 seconds
+
+DateTime 2025-04-27 21:50:15: 
+		Processing Method : OpenMP
+Process Time Taken: 39.2058 seconds
+
+DateTime 2025-04-27 21:52:11: 
+		Processing Method : OpenMP
+Process Time Taken: 76.774 seconds
+
+DateTime 2025-04-27 21:55:26: 
+		Processing Method : Cuda
+Process Time Taken: 120.263 seconds
+
+DateTime 2025-04-27 21:58:05: 
+		Processing Method : OpenMP
+Process Time Taken: 78.8815 seconds
+
+DateTime 2025-04-27 22:00:44: 
+		Processing Method : OpenMP
+Process Time Taken: 78.7703 seconds
+
+DateTime 2025-04-27 22:13:50: 
+		Processing Method : Serial
+Process Time Taken: 85.304 seconds
+
+DateTime 2025-04-27 22:15:58: 
+		Processing Method : Serial
+Process Time Taken: 42.4162 seconds
+
+DateTime 2025-04-27 22:20:25: 
+		Processing Method : Cuda
+Process Time Taken: 122.704 seconds
+
+DateTime 2025-04-27 22:31:07: 
+		Processing Method : OpenMP
+Process Time Taken: 271.863 seconds
+
+DateTime 2025-04-27 22:33:15: 
+		Processing Method : OpenMP
+Process Time Taken: 38.8827 seconds
+
+DateTime 2025-04-27 22:43:15: 
+		Processing Method : Serial
+Process Time Taken: 293.786 seconds
+
+DateTime 2025-04-27 22:46:05: 
+		Processing Method : O
+Process Time Taken: 44.3187 seconds
+
+DateTime 2025-04-27 22:54:08: 
+		Processing Method : Cuda
+Process Time Taken: 128.747 seconds
+
+DateTime 2025-04-28 15:27:21: 
+		Processing Method : MPI
+Process Time Taken: 2.08195 seconds
+
+DateTime 2025-04-28 15:28:33: 
+		Processing Method : MPI
+Process Time Taken: 0.120563 seconds
+
+DateTime 2025-04-28 15:28:35: 
+		Processing Method : MPI
+Process Time Taken: 2.18567 seconds
+
+DateTime 2025-04-28 15:28:36: 
+		Processing Method : MPI
+Process Time Taken: 0.157392 seconds
+
+DateTime 2025-04-28 15:28:36: 
+		Processing Method : MPI
+Process Time Taken: 0.597307 seconds
+
+DateTime 2025-04-28 15:28:38: 
+		Processing Method : MPI
+Process Time Taken: 1.38998 seconds
+
+DateTime 2025-04-28 15:28:43: 
+		Processing Method : MPI
+Process Time Taken: 4.56528 seconds
+
+DateTime 2025-04-28 15:28:48: 
+		Processing Method : MPI
+Process Time Taken: 5.01505 seconds
+
+DateTime 2025-04-28 15:28:52: 
+		Processing Method : MPI
+Process Time Taken: 3.6573 seconds
+
+DateTime 2025-04-28 15:28:56: 
+		Processing Method : MPI
+Process Time Taken: 3.24138 seconds
+
+DateTime 2025-04-28 15:28:56: 
+		Processing Method : MPI
+Process Time Taken: 0.161008 seconds
+
+DateTime 2025-04-28 15:28:56: 
+		Processing Method : MPI
+Process Time Taken: 0.158796 seconds
+
+DateTime 2025-04-28 15:28:59: 
+		Processing Method : MPI
+Process Time Taken: 1.88663 seconds
+
+DateTime 2025-04-28 15:29:01: 
+		Processing Method : MPI
+Process Time Taken: 2.17513 seconds
+
+DateTime 2025-04-28 15:29:04: 
+		Processing Method : MPI
+Process Time Taken: 2.88228 seconds
+
+DateTime 2025-04-28 15:29:09: 
+		Processing Method : MPI
+Process Time Taken: 4.33711 seconds
+
+DateTime 2025-04-28 15:29:10: 
+		Processing Method : MPI
+Process Time Taken: 0.520624 seconds
+
+DateTime 2025-04-28 15:29:10: 
+		Processing Method : MPI
+Process Time Taken: 0.144975 seconds
+
+DateTime 2025-04-28 15:29:10: 
+		Processing Method : MPI
+Process Time Taken: 0.388411 seconds
+
+DateTime 2025-04-28 15:29:10: 
+		Processing Method : MPI
+Process Time Taken: 0.1655 seconds
+
+DateTime 2025-04-28 15:29:11: 
+		Processing Method : MPI
+Process Time Taken: 0.167368 seconds
+
+DateTime 2025-04-28 15:29:11: 
+		Processing Method : MPI
+Process Time Taken: 0.079624 seconds
+
+DateTime 2025-04-28 15:29:12: 
+		Processing Method : MPI
+Process Time Taken: 0.935315 seconds
+
+DateTime 2025-04-28 15:29:13: 
+		Processing Method : MPI
+Process Time Taken: 1.00865 seconds
+
+DateTime 2025-04-28 15:29:13: 
+		Processing Method : MPI
+Process Time Taken: 0.180891 seconds
+
+DateTime 2025-04-28 15:29:25: 
+		Processing Method : MPI
+Process Time Taken: 11.1519 seconds
+
+DateTime 2025-04-28 15:29:30: 
+		Processing Method : MPI
+Process Time Taken: 4.23516 seconds
+
+DateTime 2025-04-28 15:29:35: 
+		Processing Method : MPI
+Process Time Taken: 4.53089 seconds
+
+DateTime 2025-04-28 15:29:36: 
+		Processing Method : MPI
+Process Time Taken: 1.00884 seconds
+
+DateTime 2025-04-28 15:29:38: 
+		Processing Method : MPI
+Process Time Taken: 1.1326 seconds
+
+DateTime 2025-04-28 15:29:40: 
+		Processing Method : MPI
+Process Time Taken: 2.15418 seconds
+
+DateTime 2025-04-28 15:29:40: 
+		Processing Method : MPI
+Process Time Taken: 0.161011 seconds
+
+DateTime 2025-04-28 15:29:40: 
+		Processing Method : MPI
+Process Time Taken: 0.164502 seconds
+
+DateTime 2025-04-28 15:29:41: 
+		Processing Method : MPI
+Process Time Taken: 0.752197 seconds
+
+DateTime 2025-04-28 15:29:42: 
+		Processing Method : MPI
+Process Time Taken: 0.516604 seconds
+
+DateTime 2025-04-28 15:29:42: 
+		Processing Method : MPI
+Process Time Taken: 0.147181 seconds
+
+DateTime 2025-04-28 15:29:45: 
+		Processing Method : MPI
+Process Time Taken: 2.22528 seconds
+
+DateTime 2025-04-28 15:29:47: 
+		Processing Method : MPI
+Process Time Taken: 2.38794 seconds
+
+DateTime 2025-04-28 15:29:47: 
+		Processing Method : MPI
+Process Time Taken: 0.166801 seconds
+
+DateTime 2025-04-28 15:29:54: 
+		Processing Method : MPI
+Process Time Taken: 5.74842 seconds
+
+DateTime 2025-04-28 15:29:54: 
+		Processing Method : MPI
+Process Time Taken: 0.176456 seconds
+
+DateTime 2025-04-28 15:29:54: 
+		Processing Method : MPI
+Process Time Taken: 0.197718 seconds
+
+DateTime 2025-04-28 15:29:55: 
+		Processing Method : MPI
+Process Time Taken: 0.168403 seconds
+
+DateTime 2025-04-28 15:29:55: 
+		Processing Method : MPI
+Process Time Taken: 0.201988 seconds
+
+DateTime 2025-04-28 15:29:55: 
+		Processing Method : MPI
+Process Time Taken: 0.132304 seconds
+
+DateTime 2025-04-28 15:29:55: 
+		Processing Method : MPI
+Process Time Taken: 0.168096 seconds
+
+DateTime 2025-04-28 15:29:56: 
+		Processing Method : MPI
+Process Time Taken: 0.186045 seconds
+
+DateTime 2025-04-28 15:30:00: 
+		Processing Method : MPI
+Process Time Taken: 4.4636 seconds
+
+DateTime 2025-04-28 15:30:01: 
+		Processing Method : MPI
+Process Time Taken: 0.204928 seconds
+
+DateTime 2025-04-28 15:30:01: 
+		Processing Method : MPI
+Process Time Taken: 0.161783 seconds
+
+DateTime 2025-04-28 15:30:01: 
+		Processing Method : MPI
+Process Time Taken: 0.148339 seconds
+
+DateTime 2025-04-28 15:30:01: 
+		Processing Method : MPI
+Process Time Taken: 0.156118 seconds
+
+DateTime 2025-04-28 15:30:07: 
+		Processing Method : MPI
+Process Time Taken: 5.30986 seconds
+
+DateTime 2025-04-28 15:30:08: 
+		Processing Method : MPI
+Process Time Taken: 0.262791 seconds
+
+DateTime 2025-04-28 15:30:09: 
+		Processing Method : MPI
+Process Time Taken: 1.41868 seconds
+
+DateTime 2025-04-28 15:30:18: 
+		Processing Method : MPI
+Process Time Taken: 8.2177 seconds
+
+DateTime 2025-04-28 15:30:23: 
+		Processing Method : MPI
+Process Time Taken: 4.55662 seconds
+
+DateTime 2025-04-28 15:30:27: 
+		Processing Method : MPI
+Process Time Taken: 3.88529 seconds
+
+DateTime 2025-04-28 15:30:28: 
+		Processing Method : MPI
+Process Time Taken: 1.03622 seconds
+
+DateTime 2025-04-28 15:30:32: 
+		Processing Method : MPI
+Process Time Taken: 3.08815 seconds
+
+DateTime 2025-04-28 15:30:32: 
+		Processing Method : MPI
+Process Time Taken: 0.656833 seconds
+
+DateTime 2025-04-28 15:30:33: 
+		Processing Method : MPI
+Process Time Taken: 0.554201 seconds
+
+DateTime 2025-04-28 15:30:36: 
+		Processing Method : MPI
+Process Time Taken: 3.00691 seconds
+
+DateTime 2025-04-28 15:30:37: 
+		Processing Method : MPI
+Process Time Taken: 0.264209 seconds
+
+DateTime 2025-04-28 15:30:37: 
+		Processing Method : MPI
+Process Time Taken: 0.139606 seconds
+
+DateTime 2025-04-28 15:30:39: 
+		Processing Method : MPI
+Process Time Taken: 2.00466 seconds
+
+DateTime 2025-04-28 15:30:41: 
+		Processing Method : MPI
+Process Time Taken: 1.40572 seconds
+
+DateTime 2025-04-28 15:30:41: 
+		Processing Method : MPI
+Process Time Taken: 0.142014 seconds
+
+DateTime 2025-04-28 15:30:41: 
+		Processing Method : MPI
+Process Time Taken: 0.141369 seconds
+
+DateTime 2025-04-28 15:30:41: 
+		Processing Method : MPI
+Process Time Taken: 0.282328 seconds
+
+DateTime 2025-04-28 15:30:42: 
+		Processing Method : MPI
+Process Time Taken: 0.116885 seconds
+
+DateTime 2025-04-28 15:30:42: 
+		Processing Method : MPI
+Process Time Taken: 0.168652 seconds
+
+DateTime 2025-04-28 15:30:42: 
+		Processing Method : MPI
+Process Time Taken: 0.14153 seconds
+
+DateTime 2025-04-28 15:30:42: 
+		Processing Method : MPI
+Process Time Taken: 0.144898 seconds
+
+DateTime 2025-04-28 15:30:43: 
+		Processing Method : MPI
+Process Time Taken: 0.783156 seconds
+
+DateTime 2025-04-28 15:30:44: 
+		Processing Method : MPI
+Process Time Taken: 0.452639 seconds
+
+DateTime 2025-04-28 15:30:47: 
+		Processing Method : MPI
+Process Time Taken: 3.09304 seconds
+
+DateTime 2025-04-28 15:30:57: 
+		Processing Method : MPI
+Process Time Taken: 8.66657 seconds
+
+DateTime 2025-04-28 15:30:57: 
+		Processing Method : MPI
+Process Time Taken: 0.206416 seconds
+
+DateTime 2025-04-28 15:30:57: 
+		Processing Method : MPI
+Process Time Taken: 0.320615 seconds
+
+DateTime 2025-04-28 15:31:01: 
+		Processing Method : MPI
+Process Time Taken: 3.59783 seconds
+
+DateTime 2025-04-28 15:31:02: 
+		Processing Method : MPI
+Process Time Taken: 0.340394 seconds
+
+DateTime 2025-04-28 15:31:02: 
+		Processing Method : MPI
+Process Time Taken: 0.140509 seconds
+
+DateTime 2025-04-28 15:31:03: 
+		Processing Method : MPI
+Process Time Taken: 0.926208 seconds
+
+DateTime 2025-04-28 15:31:03: 
+		Processing Method : MPI
+Process Time Taken: 0.13988 seconds
+
+DateTime 2025-04-28 15:31:10: 
+		Processing Method : MPI
+Process Time Taken: 5.9108 seconds
+
+DateTime 2025-04-28 15:31:11: 
+		Processing Method : MPI
+Process Time Taken: 1.5732 seconds
+
+DateTime 2025-04-28 15:31:14: 
+		Processing Method : MPI
+Process Time Taken: 2.49008 seconds
+
+DateTime 2025-04-28 15:31:15: 
+		Processing Method : MPI
+Process Time Taken: 1.04421 seconds
+
+DateTime 2025-04-28 15:31:16: 
+		Processing Method : MPI
+Process Time Taken: 0.937266 seconds
+
+DateTime 2025-04-28 15:31:19: 
+		Processing Method : MPI
+Process Time Taken: 2.03509 seconds
+
+DateTime 2025-04-28 15:31:19: 
+		Processing Method : MPI
+Process Time Taken: 0.142777 seconds
+
+DateTime 2025-04-28 15:31:20: 
+		Processing Method : MPI
+Process Time Taken: 0.703096 seconds
+
+DateTime 2025-04-28 15:31:21: 
+		Processing Method : MPI
+Process Time Taken: 1.46663 seconds
+
+DateTime 2025-04-28 15:31:22: 
+		Processing Method : MPI
+Process Time Taken: 0.131603 seconds
+
+DateTime 2025-04-28 15:31:22: 
+		Processing Method : MPI
+Process Time Taken: 0.131954 seconds
+
+DateTime 2025-04-28 15:31:24: 
+		Processing Method : MPI
+Process Time Taken: 1.74344 seconds
+
+DateTime 2025-04-28 15:31:26: 
+		Processing Method : MPI
+Process Time Taken: 2.12326 seconds
+
+DateTime 2025-04-28 15:31:27: 
+		Processing Method : MPI
+Process Time Taken: 0.86725 seconds
+
+DateTime 2025-04-28 15:31:27: 
+		Processing Method : MPI
+Process Time Taken: 0.142841 seconds
+
+DateTime 2025-04-28 15:31:28: 
+		Processing Method : MPI
+Process Time Taken: 0.488986 seconds
+
+DateTime 2025-04-28 15:31:28: 
+		Processing Method : MPI
+Process Time Taken: 0.307463 seconds
+
+DateTime 2025-04-28 15:31:30: 
+		Processing Method : MPI
+Process Time Taken: 1.29667 seconds
+
+DateTime 2025-04-28 15:31:34: 
+		Processing Method : MPI
+Process Time Taken: 3.66288 seconds
+
+DateTime 2025-04-28 15:31:34: 
+		Processing Method : MPI
+Process Time Taken: 0.133522 seconds
+
+DateTime 2025-04-28 15:31:34: 
+		Processing Method : MPI
+Process Time Taken: 0.495833 seconds
+
+DateTime 2025-04-28 15:31:36: 
+		Processing Method : MPI
+Process Time Taken: 1.48155 seconds
+
+DateTime 2025-04-28 15:31:37: 
+		Processing Method : MPI
+Process Time Taken: 1.17528 seconds
+
+DateTime 2025-04-28 15:31:38: 
+		Processing Method : MPI
+Process Time Taken: 0.823781 seconds
+
+DateTime 2025-04-28 15:31:39: 
+		Processing Method : MPI
+Process Time Taken: 0.486482 seconds
+
+DateTime 2025-04-28 15:31:39: 
+		Processing Method : MPI
+Process Time Taken: 0.444863 seconds
+
+DateTime 2025-04-28 15:31:42: 
+		Processing Method : MPI
+Process Time Taken: 2.62359 seconds
+
+DateTime 2025-04-28 15:31:43: 
+		Processing Method : MPI
+Process Time Taken: 0.165939 seconds
+
+DateTime 2025-04-28 15:31:45: 
+		Processing Method : MPI
+Process Time Taken: 2.16108 seconds
+
+DateTime 2025-04-28 15:31:48: 
+		Processing Method : MPI
+Process Time Taken: 2.59846 seconds
+
+DateTime 2025-04-28 15:31:49: 
+		Processing Method : MPI
+Process Time Taken: 0.889076 seconds
+
+DateTime 2025-04-28 15:31:49: 
+		Processing Method : MPI
+Process Time Taken: 0.165207 seconds
+
+DateTime 2025-04-28 15:31:49: 
+		Processing Method : MPI
+Process Time Taken: 0.153783 seconds
+
+DateTime 2025-04-28 15:31:50: 
+		Processing Method : MPI
+Process Time Taken: 0.293256 seconds
+
+DateTime 2025-04-28 15:31:51: 
+		Processing Method : MPI
+Process Time Taken: 0.874456 seconds
+
+DateTime 2025-04-28 15:31:51: 
+		Processing Method : MPI
+Process Time Taken: 0.499095 seconds
+
+DateTime 2025-04-28 15:31:52: 
+		Processing Method : MPI
+Process Time Taken: 0.294427 seconds
+
+DateTime 2025-04-28 15:31:53: 
+		Processing Method : MPI
+Process Time Taken: 1.52777 seconds
+
+DateTime 2025-04-28 15:31:55: 
+		Processing Method : MPI
+Process Time Taken: 1.38099 seconds
+
+DateTime 2025-04-28 15:31:57: 
+		Processing Method : MPI
+Process Time Taken: 1.84691 seconds
+
+DateTime 2025-04-28 15:31:59: 
+		Processing Method : MPI
+Process Time Taken: 1.97538 seconds
+
+DateTime 2025-04-28 15:32:00: 
+		Processing Method : MPI
+Process Time Taken: 0.827047 seconds
+
+DateTime 2025-04-28 15:32:00: 
+		Processing Method : MPI
+Process Time Taken: 0.166905 seconds
+
+DateTime 2025-04-28 15:32:01: 
+		Processing Method : MPI
+Process Time Taken: 0.956372 seconds
+
+DateTime 2025-04-28 15:32:02: 
+		Processing Method : MPI
+Process Time Taken: 0.177132 seconds
+
+DateTime 2025-04-28 15:32:02: 
+		Processing Method : MPI
+Process Time Taken: 0.389153 seconds
+
+DateTime 2025-04-28 15:32:02: 
+		Processing Method : MPI
+Process Time Taken: 0.156067 seconds
+
+DateTime 2025-04-28 15:32:03: 
+		Processing Method : MPI
+Process Time Taken: 0.157695 seconds
+
+DateTime 2025-04-28 15:32:05: 
+		Processing Method : MPI
+Process Time Taken: 2.58112 seconds
+
+DateTime 2025-04-28 15:32:08: 
+		Processing Method : MPI
+Process Time Taken: 2.05378 seconds
+
+DateTime 2025-04-28 15:32:21: 
+		Processing Method : MPI
+Process Time Taken: 11.9132 seconds
+
+DateTime 2025-04-28 15:32:21: 
+		Processing Method : MPI
+Process Time Taken: 0.547299 seconds
+
+DateTime 2025-04-28 15:32:22: 
+		Processing Method : MPI
+Process Time Taken: 0.693192 seconds
+
+DateTime 2025-04-28 15:32:23: 
+		Processing Method : MPI
+Process Time Taken: 0.503433 seconds
+
+DateTime 2025-04-28 15:32:30: 
+		Processing Method : MPI
+Process Time Taken: 6.75023 seconds
+
+DateTime 2025-04-28 15:32:31: 
+		Processing Method : MPI
+Process Time Taken: 0.840501 seconds
+
+DateTime 2025-04-28 15:32:31: 
+		Processing Method : MPI
+Process Time Taken: 0.167889 seconds
+
+DateTime 2025-04-28 15:32:32: 
+		Processing Method : MPI
+Process Time Taken: 0.253245 seconds
+
+DateTime 2025-04-28 15:32:32: 
+		Processing Method : MPI
+Process Time Taken: 0.204079 seconds
+
+DateTime 2025-04-28 15:32:33: 
+		Processing Method : MPI
+Process Time Taken: 0.999017 seconds
+
+DateTime 2025-04-28 15:32:34: 
+		Processing Method : MPI
+Process Time Taken: 0.351324 seconds
+
+DateTime 2025-04-28 15:32:34: 
+		Processing Method : MPI
+Process Time Taken: 0.506312 seconds
+
+DateTime 2025-04-28 15:32:35: 
+		Processing Method : MPI
+Process Time Taken: 1.00567 seconds
+
+DateTime 2025-04-28 15:33:01: 
+		Processing Method : MPI
+Process Time Taken: 23.8427 seconds
+
+DateTime 2025-04-28 15:33:04: 
+		Processing Method : MPI
+Process Time Taken: 2.62754 seconds
+
+DateTime 2025-04-28 15:33:05: 
+		Processing Method : MPI
+Process Time Taken: 0.760636 seconds
+
+DateTime 2025-04-28 15:33:06: 
+		Processing Method : MPI
+Process Time Taken: 0.465495 seconds
+
+DateTime 2025-04-28 15:33:06: 
+		Processing Method : MPI
+Process Time Taken: 0.543584 seconds
+
+DateTime 2025-04-28 15:33:24: 
+		Processing Method : MPI
+Process Time Taken: 16.5335 seconds
+
+DateTime 2025-04-28 15:33:35: 
+		Processing Method : MPI
+Process Time Taken: 9.27751 seconds
+
+DateTime 2025-04-28 15:33:35: 
+		Processing Method : MPI
+Process Time Taken: 0.370602 seconds
+
+DateTime 2025-04-28 15:33:36: 
+		Processing Method : MPI
+Process Time Taken: 0.572727 seconds
+
+DateTime 2025-04-28 15:33:41: 
+		Processing Method : MPI
+Process Time Taken: 4.58615 seconds
+
+DateTime 2025-04-28 15:33:41: 
+		Processing Method : MPI
+Process Time Taken: 0.162899 seconds
+
+DateTime 2025-04-28 15:33:41: 
+		Processing Method : MPI
+Process Time Taken: 0.320037 seconds
+
+DateTime 2025-04-28 15:33:43: 
+		Processing Method : MPI
+Process Time Taken: 1.47457 seconds
+
+DateTime 2025-04-28 15:33:56: 
+		Processing Method : MPI
+Process Time Taken: 12.0564 seconds
+
+DateTime 2025-04-28 15:33:57: 
+		Processing Method : MPI
+Process Time Taken: 0.606833 seconds
+
+DateTime 2025-04-28 15:33:58: 
+		Processing Method : MPI
+Process Time Taken: 0.473638 seconds
+
+DateTime 2025-04-28 15:33:58: 
+		Processing Method : MPI
+Process Time Taken: 0.248754 seconds
+
+DateTime 2025-04-28 15:33:58: 
+		Processing Method : MPI
+Process Time Taken: 0.165634 seconds
+
+DateTime 2025-04-28 15:34:00: 
+		Processing Method : MPI
+Process Time Taken: 1.96329 seconds
+
+DateTime 2025-04-28 15:34:01: 
+		Processing Method : MPI
+Process Time Taken: 0.818098 seconds
+
+DateTime 2025-04-28 15:34:02: 
+		Processing Method : MPI
+Process Time Taken: 0.197069 seconds
+
+DateTime 2025-04-28 15:34:03: 
+		Processing Method : MPI
+Process Time Taken: 1.09633 seconds
+
+DateTime 2025-04-28 15:34:04: 
+		Processing Method : MPI
+Process Time Taken: 0.703417 seconds
+
+DateTime 2025-04-28 15:34:04: 
+		Processing Method : MPI
+Process Time Taken: 0.204774 seconds
+
+DateTime 2025-04-28 15:34:05: 
+		Processing Method : MPI
+Process Time Taken: 0.946843 seconds
+
+DateTime 2025-04-28 15:34:07: 
+		Processing Method : MPI
+Process Time Taken: 1.49052 seconds
+
+DateTime 2025-04-28 15:34:07: 
+		Processing Method : MPI
+Process Time Taken: 0.26661 seconds
+
+DateTime 2025-04-28 15:34:08: 
+		Processing Method : MPI
+Process Time Taken: 0.846657 seconds
+
+DateTime 2025-04-28 15:34:08: 
+		Processing Method : MPI
+Process Time Taken: 0.154048 seconds
+
+DateTime 2025-04-28 15:34:08: 
+		Processing Method : MPI
+Process Time Taken: 0.158676 seconds
+
+DateTime 2025-04-28 15:34:09: 
+		Processing Method : MPI
+Process Time Taken: 0.415577 seconds
+
+DateTime 2025-04-28 15:34:09: 
+		Processing Method : MPI
+Process Time Taken: 0.187556 seconds
+
+DateTime 2025-04-28 15:34:10: 
+		Processing Method : MPI
+Process Time Taken: 0.59033 seconds
+
+DateTime 2025-04-28 15:34:12: 
+		Processing Method : MPI
+Process Time Taken: 1.88812 seconds
+
+DateTime 2025-04-28 15:34:14: 
+		Processing Method : MPI
+Process Time Taken: 1.85175 seconds
+
+DateTime 2025-04-28 15:34:14: 
+		Processing Method : MPI
+Process Time Taken: 0.190566 seconds
+
+DateTime 2025-04-28 15:34:14: 
+		Processing Method : MPI
+Process Time Taken: 0.249838 seconds
+
+DateTime 2025-04-28 15:34:15: 
+		Processing Method : MPI
+Process Time Taken: 0.16378 seconds
+
+DateTime 2025-04-28 15:34:17: 
+		Processing Method : MPI
+Process Time Taken: 2.4308 seconds
+
+DateTime 2025-04-28 15:34:18: 
+		Processing Method : MPI
+Process Time Taken: 0.766906 seconds
+
+DateTime 2025-04-28 15:34:19: 
+		Processing Method : MPI
+Process Time Taken: 1.02781 seconds
+
+DateTime 2025-04-28 15:34:21: 
+		Processing Method : MPI
+Process Time Taken: 0.954083 seconds
+
+DateTime 2025-04-28 15:34:21: 
+		Processing Method : MPI
+Process Time Taken: 0.616125 seconds
+
+DateTime 2025-04-28 15:34:22: 
+		Processing Method : MPI
+Process Time Taken: 0.20832 seconds
+
+DateTime 2025-04-28 15:34:23: 
+		Processing Method : MPI
+Process Time Taken: 1.54327 seconds
+
+DateTime 2025-04-28 15:34:24: 
+		Processing Method : MPI
+Process Time Taken: 0.337541 seconds
+
+DateTime 2025-04-28 15:34:24: 
+		Processing Method : MPI
+Process Time Taken: 0.155834 seconds
+
+DateTime 2025-04-28 15:34:26: 
+		Processing Method : MPI
+Process Time Taken: 2.20993 seconds
+
+DateTime 2025-04-28 15:34:31: 
+		Processing Method : MPI
+Process Time Taken: 3.91165 seconds
+
+DateTime 2025-04-28 15:34:32: 
+		Processing Method : MPI
+Process Time Taken: 1.13866 seconds
+
+DateTime 2025-04-28 15:34:35: 
+		Processing Method : MPI
+Process Time Taken: 2.6848 seconds
+
+DateTime 2025-04-28 15:34:36: 
+		Processing Method : MPI
+Process Time Taken: 0.94021 seconds
+
+DateTime 2025-04-28 15:34:38: 
+		Processing Method : MPI
+Process Time Taken: 1.77479 seconds
+
+DateTime 2025-04-28 15:34:39: 
+		Processing Method : MPI
+Process Time Taken: 0.601374 seconds
+
+DateTime 2025-04-28 15:35:32: 
+		Processing Method : MPI
+Process Time Taken: 48.6629 seconds
+
+DateTime 2025-04-28 16:19:54: 
+		Processing Method : MPI
+Process Time Taken: 1.97867 seconds
+
+DateTime 2025-04-28 16:22:04: 
+		Processing Method : MPI
+Process Time Taken: 0.0904702 seconds
+
+DateTime 2025-04-29 08:56:29: 
+		Processing Method : MPI
+Process Time Taken: 0.0591603 seconds
+
+DateTime 2025-04-29 08:56:29: 
+		Processing Method : MPI
+Process Time Taken: 0.258637 seconds
+
+DateTime 2025-04-29 08:56:29: 
+		Processing Method : MPI
+Process Time Taken: 0.0453019 seconds
+
+DateTime 2025-04-29 08:56:30: 
+		Processing Method : MPI
+Process Time Taken: 0.0735718 seconds
+
+DateTime 2025-04-29 08:56:30: 
+		Processing Method : MPI
+Process Time Taken: 0.170779 seconds
+
+DateTime 2025-04-29 08:56:31: 
+		Processing Method : MPI
+Process Time Taken: 0.51667 seconds
+
+DateTime 2025-04-29 08:56:32: 
+		Processing Method : MPI
+Process Time Taken: 0.61364 seconds
+
+DateTime 2025-04-29 08:56:33: 
+		Processing Method : MPI
+Process Time Taken: 0.445087 seconds
+
+DateTime 2025-04-29 08:56:33: 
+		Processing Method : MPI
+Process Time Taken: 0.39849 seconds
+
+DateTime 2025-04-29 08:56:33: 
+		Processing Method : MPI
+Process Time Taken: 0.0307273 seconds
+
+DateTime 2025-04-29 08:56:33: 
+		Processing Method : MPI
+Process Time Taken: 0.031284 seconds
+
+DateTime 2025-04-29 08:56:34: 
+		Processing Method : MPI
+Process Time Taken: 0.215516 seconds
+
+DateTime 2025-04-29 08:56:34: 
+		Processing Method : MPI
+Process Time Taken: 0.307714 seconds
+
+DateTime 2025-04-29 08:56:35: 
+		Processing Method : MPI
+Process Time Taken: 0.398872 seconds
+
+DateTime 2025-04-29 08:56:36: 
+		Processing Method : MPI
+Process Time Taken: 0.476385 seconds
+
+DateTime 2025-04-29 08:56:36: 
+		Processing Method : MPI
+Process Time Taken: 0.0813565 seconds
+
+DateTime 2025-04-29 08:56:36: 
+		Processing Method : MPI
+Process Time Taken: 0.0299571 seconds
+
+DateTime 2025-04-29 08:56:36: 
+		Processing Method : MPI
+Process Time Taken: 0.0555598 seconds
+
+DateTime 2025-04-29 08:56:36: 
+		Processing Method : MPI
+Process Time Taken: 0.0389261 seconds
+
+DateTime 2025-04-29 08:56:36: 
+		Processing Method : MPI
+Process Time Taken: 0.0378181 seconds
+
+DateTime 2025-04-29 08:56:36: 
+		Processing Method : MPI
+Process Time Taken: 0.0253392 seconds
+
+DateTime 2025-04-29 08:56:37: 
+		Processing Method : MPI
+Process Time Taken: 0.127973 seconds
+
+DateTime 2025-04-29 08:56:37: 
+		Processing Method : MPI
+Process Time Taken: 0.125893 seconds
+
+DateTime 2025-04-29 08:56:37: 
+		Processing Method : MPI
+Process Time Taken: 0.0458673 seconds
+
+DateTime 2025-04-29 08:56:39: 
+		Processing Method : MPI
+Process Time Taken: 1.20646 seconds
+
+DateTime 2025-04-29 08:56:40: 
+		Processing Method : MPI
+Process Time Taken: 0.503478 seconds
+
+DateTime 2025-04-29 08:56:41: 
+		Processing Method : MPI
+Process Time Taken: 0.574463 seconds
+
+DateTime 2025-04-29 08:56:41: 
+		Processing Method : MPI
+Process Time Taken: 0.164263 seconds
+
+DateTime 2025-04-29 08:56:42: 
+		Processing Method : MPI
+Process Time Taken: 0.173156 seconds
+
+DateTime 2025-04-29 08:56:42: 
+		Processing Method : MPI
+Process Time Taken: 0.277675 seconds
+
+DateTime 2025-04-29 08:56:42: 
+		Processing Method : MPI
+Process Time Taken: 0.0474047 seconds
+
+DateTime 2025-04-29 08:56:42: 
+		Processing Method : MPI
+Process Time Taken: 0.0414667 seconds
+
+DateTime 2025-04-29 08:56:42: 
+		Processing Method : MPI
+Process Time Taken: 0.107707 seconds
+
+DateTime 2025-04-29 08:56:43: 
+		Processing Method : MPI
+Process Time Taken: 0.0930028 seconds
+
+DateTime 2025-04-29 08:56:43: 
+		Processing Method : MPI
+Process Time Taken: 0.0290333 seconds
+
+DateTime 2025-04-29 08:56:43: 
+		Processing Method : MPI
+Process Time Taken: 0.273447 seconds
+
+DateTime 2025-04-29 08:56:44: 
+		Processing Method : MPI
+Process Time Taken: 0.327979 seconds
+
+DateTime 2025-04-29 08:56:44: 
+		Processing Method : MPI
+Process Time Taken: 0.0468423 seconds
+
+DateTime 2025-04-29 08:56:45: 
+		Processing Method : MPI
+Process Time Taken: 0.660657 seconds
+
+DateTime 2025-04-29 08:56:45: 
+		Processing Method : MPI
+Process Time Taken: 0.0344036 seconds
+
+DateTime 2025-04-29 08:56:45: 
+		Processing Method : MPI
+Process Time Taken: 0.0345511 seconds
+
+DateTime 2025-04-29 08:56:45: 
+		Processing Method : MPI
+Process Time Taken: 0.0328411 seconds
+
+DateTime 2025-04-29 08:56:45: 
+		Processing Method : MPI
+Process Time Taken: 0.0310739 seconds
+
+DateTime 2025-04-29 08:56:45: 
+		Processing Method : MPI
+Process Time Taken: 0.0272709 seconds
+
+DateTime 2025-04-29 08:56:46: 
+		Processing Method : MPI
+Process Time Taken: 0.0313745 seconds
+
+DateTime 2025-04-29 08:56:46: 
+		Processing Method : MPI
+Process Time Taken: 0.0464983 seconds
+
+DateTime 2025-04-29 08:56:46: 
+		Processing Method : MPI
+Process Time Taken: 0.502018 seconds
+
+DateTime 2025-04-29 08:56:47: 
+		Processing Method : MPI
+Process Time Taken: 0.0628536 seconds
+
+DateTime 2025-04-29 08:56:47: 
+		Processing Method : MPI
+Process Time Taken: 0.0471473 seconds
+
+DateTime 2025-04-29 08:56:47: 
+		Processing Method : MPI
+Process Time Taken: 0.048797 seconds
+
+DateTime 2025-04-29 08:56:47: 
+		Processing Method : MPI
+Process Time Taken: 0.0288818 seconds
+
+DateTime 2025-04-29 08:56:48: 
+		Processing Method : MPI
+Process Time Taken: 0.663325 seconds
+
+DateTime 2025-04-29 08:56:48: 
+		Processing Method : MPI
+Process Time Taken: 0.0473806 seconds
+
+DateTime 2025-04-29 08:56:48: 
+		Processing Method : MPI
+Process Time Taken: 0.171007 seconds
+
+DateTime 2025-04-29 08:56:50: 
+		Processing Method : MPI
+Process Time Taken: 0.944227 seconds
+
+DateTime 2025-04-29 08:56:51: 
+		Processing Method : MPI
+Process Time Taken: 0.580121 seconds
+
+DateTime 2025-04-29 08:56:52: 
+		Processing Method : MPI
+Process Time Taken: 0.517467 seconds
+
+DateTime 2025-04-29 08:56:52: 
+		Processing Method : MPI
+Process Time Taken: 0.143082 seconds
+
+DateTime 2025-04-29 08:56:53: 
+		Processing Method : MPI
+Process Time Taken: 0.386326 seconds
+
+DateTime 2025-04-29 08:56:53: 
+		Processing Method : MPI
+Process Time Taken: 0.105087 seconds
+
+DateTime 2025-04-29 08:56:53: 
+		Processing Method : MPI
+Process Time Taken: 0.105069 seconds
+
+DateTime 2025-04-29 08:56:54: 
+		Processing Method : MPI
+Process Time Taken: 0.39063 seconds
+
+DateTime 2025-04-29 08:56:54: 
+		Processing Method : MPI
+Process Time Taken: 0.0724412 seconds
+
+DateTime 2025-04-29 08:56:54: 
+		Processing Method : MPI
+Process Time Taken: 0.0313492 seconds
+
+DateTime 2025-04-29 08:56:54: 
+		Processing Method : MPI
+Process Time Taken: 0.288253 seconds
+
+DateTime 2025-04-29 08:56:55: 
+		Processing Method : MPI
+Process Time Taken: 0.206699 seconds
+
+DateTime 2025-04-29 08:56:55: 
+		Processing Method : MPI
+Process Time Taken: 0.0332667 seconds
+
+DateTime 2025-04-29 08:56:55: 
+		Processing Method : MPI
+Process Time Taken: 0.0443519 seconds
+
+DateTime 2025-04-29 08:56:55: 
+		Processing Method : MPI
+Process Time Taken: 0.047116 seconds
+
+DateTime 2025-04-29 08:56:55: 
+		Processing Method : MPI
+Process Time Taken: 0.0270744 seconds
+
+DateTime 2025-04-29 08:56:55: 
+		Processing Method : MPI
+Process Time Taken: 0.0454456 seconds
+
+DateTime 2025-04-29 08:56:55: 
+		Processing Method : MPI
+Process Time Taken: 0.0319092 seconds
+
+DateTime 2025-04-29 08:56:55: 
+		Processing Method : MPI
+Process Time Taken: 0.0470395 seconds
+
+DateTime 2025-04-29 08:56:56: 
+		Processing Method : MPI
+Process Time Taken: 0.130714 seconds
+
+DateTime 2025-04-29 08:56:56: 
+		Processing Method : MPI
+Process Time Taken: 0.0887617 seconds
+
+DateTime 2025-04-29 08:56:57: 
+		Processing Method : MPI
+Process Time Taken: 0.46051 seconds
+
+DateTime 2025-04-29 08:56:59: 
+		Processing Method : MPI
+Process Time Taken: 1.19487 seconds
+
+DateTime 2025-04-29 08:56:59: 
+		Processing Method : MPI
+Process Time Taken: 0.0627622 seconds
+
+DateTime 2025-04-29 08:56:59: 
+		Processing Method : MPI
+Process Time Taken: 0.0543163 seconds
+
+DateTime 2025-04-29 08:57:00: 
+		Processing Method : MPI
+Process Time Taken: 0.529994 seconds
+
+DateTime 2025-04-29 08:57:00: 
+		Processing Method : MPI
+Process Time Taken: 0.0863352 seconds
+
+DateTime 2025-04-29 08:57:00: 
+		Processing Method : MPI
+Process Time Taken: 0.0317902 seconds
+
+DateTime 2025-04-29 08:57:00: 
+		Processing Method : MPI
+Process Time Taken: 0.130235 seconds
+
+DateTime 2025-04-29 08:57:00: 
+		Processing Method : MPI
+Process Time Taken: 0.0464542 seconds
+
+DateTime 2025-04-29 08:57:02: 
+		Processing Method : MPI
+Process Time Taken: 0.816754 seconds
+
+DateTime 2025-04-29 08:57:02: 
+		Processing Method : MPI
+Process Time Taken: 0.207946 seconds
+
+DateTime 2025-04-29 08:57:03: 
+		Processing Method : MPI
+Process Time Taken: 0.407042 seconds
+
+DateTime 2025-04-29 08:57:03: 
+		Processing Method : MPI
+Process Time Taken: 0.170366 seconds
+
+DateTime 2025-04-29 08:57:03: 
+		Processing Method : MPI
+Process Time Taken: 0.143485 seconds
+
+DateTime 2025-04-29 08:57:04: 
+		Processing Method : MPI
+Process Time Taken: 0.322388 seconds
+
+DateTime 2025-04-29 08:57:04: 
+		Processing Method : MPI
+Process Time Taken: 0.0326264 seconds
+
+DateTime 2025-04-29 08:57:04: 
+		Processing Method : MPI
+Process Time Taken: 0.125532 seconds
+
+DateTime 2025-04-29 08:57:05: 
+		Processing Method : MPI
+Process Time Taken: 0.224898 seconds
+
+DateTime 2025-04-29 08:57:05: 
+		Processing Method : MPI
+Process Time Taken: 0.0482819 seconds
+
+DateTime 2025-04-29 08:57:05: 
+		Processing Method : MPI
+Process Time Taken: 0.0429568 seconds
+
+DateTime 2025-04-29 08:57:05: 
+		Processing Method : MPI
+Process Time Taken: 0.259839 seconds
+
+DateTime 2025-04-29 08:57:06: 
+		Processing Method : MPI
+Process Time Taken: 0.325738 seconds
+
+DateTime 2025-04-29 08:57:06: 
+		Processing Method : MPI
+Process Time Taken: 0.131434 seconds
+
+DateTime 2025-04-29 08:57:06: 
+		Processing Method : MPI
+Process Time Taken: 0.0423776 seconds
+
+DateTime 2025-04-29 08:57:06: 
+		Processing Method : MPI
+Process Time Taken: 0.0784368 seconds
+
+DateTime 2025-04-29 08:57:06: 
+		Processing Method : MPI
+Process Time Taken: 0.0524696 seconds
+
+DateTime 2025-04-29 08:57:07: 
+		Processing Method : MPI
+Process Time Taken: 0.177906 seconds
+
+DateTime 2025-04-29 08:57:08: 
+		Processing Method : MPI
+Process Time Taken: 0.489623 seconds
+
+DateTime 2025-04-29 08:57:08: 
+		Processing Method : MPI
+Process Time Taken: 0.0350627 seconds
+
+DateTime 2025-04-29 08:57:08: 
+		Processing Method : MPI
+Process Time Taken: 0.112043 seconds
+
+DateTime 2025-04-29 08:57:08: 
+		Processing Method : MPI
+Process Time Taken: 0.190061 seconds
+
+DateTime 2025-04-29 08:57:08: 
+		Processing Method : MPI
+Process Time Taken: 0.165391 seconds
+
+DateTime 2025-04-29 08:57:09: 
+		Processing Method : MPI
+Process Time Taken: 0.110918 seconds
+
+DateTime 2025-04-29 08:57:09: 
+		Processing Method : MPI
+Process Time Taken: 0.0869925 seconds
+
+DateTime 2025-04-29 08:57:09: 
+		Processing Method : MPI
+Process Time Taken: 0.0817265 seconds
+
+DateTime 2025-04-29 08:57:10: 
+		Processing Method : MPI
+Process Time Taken: 0.317673 seconds
+
+DateTime 2025-04-29 08:57:10: 
+		Processing Method : MPI
+Process Time Taken: 0.0380962 seconds
+
+DateTime 2025-04-29 08:57:10: 
+		Processing Method : MPI
+Process Time Taken: 0.307397 seconds
+
+DateTime 2025-04-29 08:57:11: 
+		Processing Method : MPI
+Process Time Taken: 0.316089 seconds
+
+DateTime 2025-04-29 08:57:11: 
+		Processing Method : MPI
+Process Time Taken: 0.125998 seconds
+
+DateTime 2025-04-29 08:57:11: 
+		Processing Method : MPI
+Process Time Taken: 0.046178 seconds
+
+DateTime 2025-04-29 08:57:11: 
+		Processing Method : MPI
+Process Time Taken: 0.0310603 seconds
+
+DateTime 2025-04-29 08:57:11: 
+		Processing Method : MPI
+Process Time Taken: 0.0491812 seconds
+
+DateTime 2025-04-29 08:57:11: 
+		Processing Method : MPI
+Process Time Taken: 0.108898 seconds
+
+DateTime 2025-04-29 08:57:12: 
+		Processing Method : MPI
+Process Time Taken: 0.0708567 seconds
+
+DateTime 2025-04-29 08:57:12: 
+		Processing Method : MPI
+Process Time Taken: 0.0477193 seconds
+
+DateTime 2025-04-29 08:57:12: 
+		Processing Method : MPI
+Process Time Taken: 0.182494 seconds
+
+DateTime 2025-04-29 08:57:12: 
+		Processing Method : MPI
+Process Time Taken: 0.198947 seconds
+
+DateTime 2025-04-29 08:57:13: 
+		Processing Method : MPI
+Process Time Taken: 0.272333 seconds
+
+DateTime 2025-04-29 08:57:13: 
+		Processing Method : MPI
+Process Time Taken: 0.267895 seconds
+
+DateTime 2025-04-29 08:57:13: 
+		Processing Method : MPI
+Process Time Taken: 0.110748 seconds
+
+DateTime 2025-04-29 08:57:14: 
+		Processing Method : MPI
+Process Time Taken: 0.0288594 seconds
+
+DateTime 2025-04-29 08:57:14: 
+		Processing Method : MPI
+Process Time Taken: 0.152617 seconds
+
+DateTime 2025-04-29 08:57:14: 
+		Processing Method : MPI
+Process Time Taken: 0.0320014 seconds
+
+DateTime 2025-04-29 08:57:14: 
+		Processing Method : MPI
+Process Time Taken: 0.0572621 seconds
+
+DateTime 2025-04-29 08:57:14: 
+		Processing Method : MPI
+Process Time Taken: 0.0387111 seconds
+
+DateTime 2025-04-29 08:57:14: 
+		Processing Method : MPI
+Process Time Taken: 0.0292583 seconds
+
+DateTime 2025-04-29 08:57:15: 
+		Processing Method : MPI
+Process Time Taken: 0.415341 seconds
+
+DateTime 2025-04-29 08:57:15: 
+		Processing Method : MPI
+Process Time Taken: 0.248897 seconds
+
+DateTime 2025-04-29 08:57:18: 
+		Processing Method : MPI
+Process Time Taken: 1.38766 seconds
+
+DateTime 2025-04-29 08:57:18: 
+		Processing Method : MPI
+Process Time Taken: 0.101387 seconds
+
+DateTime 2025-04-29 08:57:18: 
+		Processing Method : MPI
+Process Time Taken: 0.109039 seconds
+
+DateTime 2025-04-29 08:57:18: 
+		Processing Method : MPI
+Process Time Taken: 0.0822933 seconds
+
+DateTime 2025-04-29 08:57:20: 
+		Processing Method : MPI
+Process Time Taken: 0.935792 seconds
+
+DateTime 2025-04-29 08:57:20: 
+		Processing Method : MPI
+Process Time Taken: 0.146582 seconds
+
+DateTime 2025-04-29 08:57:20: 
+		Processing Method : MPI
+Process Time Taken: 0.0484187 seconds
+
+DateTime 2025-04-29 08:57:20: 
+		Processing Method : MPI
+Process Time Taken: 0.064761 seconds
+
+DateTime 2025-04-29 08:57:20: 
+		Processing Method : MPI
+Process Time Taken: 0.0469445 seconds
+
+DateTime 2025-04-29 08:57:21: 
+		Processing Method : MPI
+Process Time Taken: 0.168063 seconds
+
+DateTime 2025-04-29 08:57:21: 
+		Processing Method : MPI
+Process Time Taken: 0.068141 seconds
+
+DateTime 2025-04-29 08:57:21: 
+		Processing Method : MPI
+Process Time Taken: 0.0928266 seconds
+
+DateTime 2025-04-29 08:57:21: 
+		Processing Method : MPI
+Process Time Taken: 0.148093 seconds
+
+DateTime 2025-04-29 08:57:26: 
+		Processing Method : MPI
+Process Time Taken: 2.5441 seconds
+
+DateTime 2025-04-29 08:57:26: 
+		Processing Method : MPI
+Process Time Taken: 0.322254 seconds
+
+DateTime 2025-04-29 08:57:26: 
+		Processing Method : MPI
+Process Time Taken: 0.119144 seconds
+
+DateTime 2025-04-29 08:57:27: 
+		Processing Method : MPI
+Process Time Taken: 0.0665469 seconds
+
+DateTime 2025-04-29 08:57:27: 
+		Processing Method : MPI
+Process Time Taken: 0.0960689 seconds
+
+DateTime 2025-04-29 08:57:30: 
+		Processing Method : MPI
+Process Time Taken: 2.04032 seconds
+
+DateTime 2025-04-29 08:57:32: 
+		Processing Method : MPI
+Process Time Taken: 1.17441 seconds
+
+DateTime 2025-04-29 08:57:32: 
+		Processing Method : MPI
+Process Time Taken: 0.0536075 seconds
+
+DateTime 2025-04-29 08:57:33: 
+		Processing Method : MPI
+Process Time Taken: 0.0994143 seconds
+
+DateTime 2025-04-29 08:57:34: 
+		Processing Method : MPI
+Process Time Taken: 0.524343 seconds
+
+DateTime 2025-04-29 08:57:34: 
+		Processing Method : MPI
+Process Time Taken: 0.05263 seconds
+
+DateTime 2025-04-29 08:57:34: 
+		Processing Method : MPI
+Process Time Taken: 0.0467393 seconds
+
+DateTime 2025-04-29 08:57:34: 
+		Processing Method : MPI
+Process Time Taken: 0.20032 seconds
+
+DateTime 2025-04-29 08:57:36: 
+		Processing Method : MPI
+Process Time Taken: 1.34953 seconds
+
+DateTime 2025-04-29 08:57:37: 
+		Processing Method : MPI
+Process Time Taken: 0.08339 seconds
+
+DateTime 2025-04-29 08:57:37: 
+		Processing Method : MPI
+Process Time Taken: 0.0733657 seconds
+
+DateTime 2025-04-29 08:57:37: 
+		Processing Method : MPI
+Process Time Taken: 0.0502356 seconds
+
+DateTime 2025-04-29 08:57:37: 
+		Processing Method : MPI
+Process Time Taken: 0.0312684 seconds
+
+DateTime 2025-04-29 08:57:37: 
+		Processing Method : MPI
+Process Time Taken: 0.233373 seconds
+
+DateTime 2025-04-29 08:57:38: 
+		Processing Method : MPI
+Process Time Taken: 0.121697 seconds
+
+DateTime 2025-04-29 08:57:38: 
+		Processing Method : MPI
+Process Time Taken: 0.0364986 seconds
+
+DateTime 2025-04-29 08:57:38: 
+		Processing Method : MPI
+Process Time Taken: 0.158928 seconds
+
+DateTime 2025-04-29 08:57:38: 
+		Processing Method : MPI
+Process Time Taken: 0.109671 seconds
+
+DateTime 2025-04-29 08:57:38: 
+		Processing Method : MPI
+Process Time Taken: 0.0411202 seconds
+
+DateTime 2025-04-29 08:57:38: 
+		Processing Method : MPI
+Process Time Taken: 0.117708 seconds
+
+DateTime 2025-04-29 08:57:39: 
+		Processing Method : MPI
+Process Time Taken: 0.19649 seconds
+
+DateTime 2025-04-29 08:57:39: 
+		Processing Method : MPI
+Process Time Taken: 0.0437691 seconds
+
+DateTime 2025-04-29 08:57:39: 
+		Processing Method : MPI
+Process Time Taken: 0.111346 seconds
+
+DateTime 2025-04-29 08:57:39: 
+		Processing Method : MPI
+Process Time Taken: 0.0411489 seconds
+
+DateTime 2025-04-29 08:57:39: 
+		Processing Method : MPI
+Process Time Taken: 0.0302423 seconds
+
+DateTime 2025-04-29 08:57:39: 
+		Processing Method : MPI
+Process Time Taken: 0.0604379 seconds
+
+DateTime 2025-04-29 08:57:39: 
+		Processing Method : MPI
+Process Time Taken: 0.0474494 seconds
+
+DateTime 2025-04-29 08:57:40: 
+		Processing Method : MPI
+Process Time Taken: 0.0831927 seconds
+
+DateTime 2025-04-29 08:57:40: 
+		Processing Method : MPI
+Process Time Taken: 0.241133 seconds
+
+DateTime 2025-04-29 08:57:41: 
+		Processing Method : MPI
+Process Time Taken: 0.231929 seconds
+
+DateTime 2025-04-29 08:57:41: 
+		Processing Method : MPI
+Process Time Taken: 0.0532862 seconds
+
+DateTime 2025-04-29 08:57:41: 
+		Processing Method : MPI
+Process Time Taken: 0.0517707 seconds
+
+DateTime 2025-04-29 08:57:41: 
+		Processing Method : MPI
+Process Time Taken: 0.0303668 seconds
+
+DateTime 2025-04-29 08:57:41: 
+		Processing Method : MPI
+Process Time Taken: 0.298623 seconds
+
+DateTime 2025-04-29 08:57:42: 
+		Processing Method : MPI
+Process Time Taken: 0.116156 seconds
+
+DateTime 2025-04-29 08:57:42: 
+		Processing Method : MPI
+Process Time Taken: 0.134628 seconds
+
+DateTime 2025-04-29 08:57:42: 
+		Processing Method : MPI
+Process Time Taken: 0.150762 seconds
+
+DateTime 2025-04-29 08:57:42: 
+		Processing Method : MPI
+Process Time Taken: 0.093551 seconds
+
+DateTime 2025-04-29 08:57:42: 
+		Processing Method : MPI
+Process Time Taken: 0.0403983 seconds
+
+DateTime 2025-04-29 08:57:43: 
+		Processing Method : MPI
+Process Time Taken: 0.214485 seconds
+
+DateTime 2025-04-29 08:57:43: 
+		Processing Method : MPI
+Process Time Taken: 0.048174 seconds
+
+DateTime 2025-04-29 08:57:43: 
+		Processing Method : MPI
+Process Time Taken: 0.0309326 seconds
+
+DateTime 2025-04-29 08:57:43: 
+		Processing Method : MPI
+Process Time Taken: 0.258652 seconds
+
+DateTime 2025-04-29 08:57:44: 
+		Processing Method : MPI
+Process Time Taken: 0.476611 seconds
+
+DateTime 2025-04-29 08:57:44: 
+		Processing Method : MPI
+Process Time Taken: 0.132191 seconds
+
+DateTime 2025-04-29 08:57:45: 
+		Processing Method : MPI
+Process Time Taken: 0.313374 seconds
+
+DateTime 2025-04-29 08:57:45: 
+		Processing Method : MPI
+Process Time Taken: 0.12172 seconds
+
+DateTime 2025-04-29 08:57:46: 
+		Processing Method : MPI
+Process Time Taken: 0.209421 seconds
+
+DateTime 2025-04-29 08:57:46: 
+		Processing Method : MPI
+Process Time Taken: 0.0941553 seconds
+
+DateTime 2025-04-29 08:57:56: 
+		Processing Method : MPI
+Process Time Taken: 5.72836 seconds
+
+DateTime 2025-04-30 01:05:15: 
+		Processing Method : MPI
+Process Time Taken: 0.0611325 seconds
+
+DateTime 2025-04-30 01:05:16: 
+		Processing Method : MPI
+Process Time Taken: 0.264227 seconds
+
+DateTime 2025-04-30 01:05:16: 
+		Processing Method : MPI
+Process Time Taken: 0.045708 seconds
+
+DateTime 2025-04-30 01:05:16: 
+		Processing Method : MPI
+Process Time Taken: 0.0979584 seconds
+
+DateTime 2025-04-30 01:05:16: 
+		Processing Method : MPI
+Process Time Taken: 0.180229 seconds
+
+DateTime 2025-04-30 01:05:17: 
+		Processing Method : MPI
+Process Time Taken: 0.608378 seconds
+
+DateTime 2025-04-30 01:05:19: 
+		Processing Method : MPI
+Process Time Taken: 0.631322 seconds
+
+DateTime 2025-04-30 01:05:19: 
+		Processing Method : MPI
+Process Time Taken: 0.465366 seconds
+
+DateTime 2025-04-30 01:05:20: 
+		Processing Method : MPI
+Process Time Taken: 0.40156 seconds
+
+DateTime 2025-04-30 01:05:20: 
+		Processing Method : MPI
+Process Time Taken: 0.0565972 seconds
+
+DateTime 2025-04-30 01:05:20: 
+		Processing Method : MPI
+Process Time Taken: 0.059616 seconds
+
+DateTime 2025-04-30 01:05:21: 
+		Processing Method : MPI
+Process Time Taken: 0.248017 seconds
+
+DateTime 2025-04-30 01:05:21: 
+		Processing Method : MPI
+Process Time Taken: 0.333795 seconds
+
+DateTime 2025-04-30 01:05:22: 
+		Processing Method : MPI
+Process Time Taken: 0.419725 seconds
+
+DateTime 2025-04-30 01:05:23: 
+		Processing Method : MPI
+Process Time Taken: 0.510383 seconds
+
+DateTime 2025-04-30 01:05:23: 
+		Processing Method : MPI
+Process Time Taken: 0.0988773 seconds
+
+DateTime 2025-04-30 01:05:23: 
+		Processing Method : MPI
+Process Time Taken: 0.0439454 seconds
+
+DateTime 2025-04-30 01:05:23: 
+		Processing Method : MPI
+Process Time Taken: 0.069101 seconds
+
+DateTime 2025-04-30 01:05:23: 
+		Processing Method : MPI
+Process Time Taken: 0.039406 seconds
+
+DateTime 2025-04-30 01:05:23: 
+		Processing Method : MPI
+Process Time Taken: 0.0399682 seconds
+
+DateTime 2025-04-30 01:05:23: 
+		Processing Method : MPI
+Process Time Taken: 0.0309566 seconds
+
+DateTime 2025-04-30 01:05:23: 
+		Processing Method : MPI
+Process Time Taken: 0.133998 seconds
+
+DateTime 2025-04-30 01:05:24: 
+		Processing Method : MPI
+Process Time Taken: 0.140727 seconds
+
+DateTime 2025-04-30 01:05:24: 
+		Processing Method : MPI
+Process Time Taken: 0.0534226 seconds
+
+DateTime 2025-04-30 01:05:26: 
+		Processing Method : MPI
+Process Time Taken: 1.26526 seconds
+
+DateTime 2025-04-30 01:05:27: 
+		Processing Method : MPI
+Process Time Taken: 0.608503 seconds
+
+DateTime 2025-04-30 01:05:28: 
+		Processing Method : MPI
+Process Time Taken: 0.672439 seconds
+
+DateTime 2025-04-30 01:05:28: 
+		Processing Method : MPI
+Process Time Taken: 0.167079 seconds
+
+DateTime 2025-04-30 01:05:28: 
+		Processing Method : MPI
+Process Time Taken: 0.165903 seconds
+
+DateTime 2025-04-30 01:05:29: 
+		Processing Method : MPI
+Process Time Taken: 0.32186 seconds
+
+DateTime 2025-04-30 01:05:29: 
+		Processing Method : MPI
+Process Time Taken: 0.0415788 seconds
+
+DateTime 2025-04-30 01:05:29: 
+		Processing Method : MPI
+Process Time Taken: 0.0381319 seconds
+
+DateTime 2025-04-30 01:05:29: 
+		Processing Method : MPI
+Process Time Taken: 0.123641 seconds
+
+DateTime 2025-04-30 01:05:29: 
+		Processing Method : MPI
+Process Time Taken: 0.121299 seconds
+
+DateTime 2025-04-30 01:05:30: 
+		Processing Method : MPI
+Process Time Taken: 0.0631865 seconds
+
+DateTime 2025-04-30 01:05:30: 
+		Processing Method : MPI
+Process Time Taken: 0.408712 seconds
+
+DateTime 2025-04-30 01:05:31: 
+		Processing Method : MPI
+Process Time Taken: 0.374024 seconds
+
+DateTime 2025-04-30 01:05:31: 
+		Processing Method : MPI
+Process Time Taken: 0.0572411 seconds
+
+DateTime 2025-04-30 01:05:32: 
+		Processing Method : MPI
+Process Time Taken: 0.771587 seconds
+
+DateTime 2025-04-30 01:05:32: 
+		Processing Method : MPI
+Process Time Taken: 0.0443522 seconds
+
+DateTime 2025-04-30 01:05:32: 
+		Processing Method : MPI
+Process Time Taken: 0.0557907 seconds
+
+DateTime 2025-04-30 01:05:32: 
+		Processing Method : MPI
+Process Time Taken: 0.0634145 seconds
+
+DateTime 2025-04-30 01:05:33: 
+		Processing Method : MPI
+Process Time Taken: 0.0491685 seconds
+
+DateTime 2025-04-30 01:05:33: 
+		Processing Method : MPI
+Process Time Taken: 0.0452556 seconds
+
+DateTime 2025-04-30 01:05:33: 
+		Processing Method : MPI
+Process Time Taken: 0.0421067 seconds
+
+DateTime 2025-04-30 01:05:33: 
+		Processing Method : MPI
+Process Time Taken: 0.0468436 seconds
+
+DateTime 2025-04-30 01:05:34: 
+		Processing Method : MPI
+Process Time Taken: 0.574182 seconds
+
+DateTime 2025-04-30 01:05:34: 
+		Processing Method : MPI
+Process Time Taken: 0.0485334 seconds
+
+DateTime 2025-04-30 01:05:34: 
+		Processing Method : MPI
+Process Time Taken: 0.0400533 seconds
+
+DateTime 2025-04-30 01:05:34: 
+		Processing Method : MPI
+Process Time Taken: 0.0544355 seconds
+
+DateTime 2025-04-30 01:05:34: 
+		Processing Method : MPI
+Process Time Taken: 0.0564233 seconds
+
+DateTime 2025-04-30 01:05:35: 
+		Processing Method : MPI
+Process Time Taken: 0.726577 seconds
+
+DateTime 2025-04-30 01:05:35: 
+		Processing Method : MPI
+Process Time Taken: 0.063789 seconds
+
+DateTime 2025-04-30 01:05:36: 
+		Processing Method : MPI
+Process Time Taken: 0.212555 seconds
+
+DateTime 2025-04-30 01:05:37: 
+		Processing Method : MPI
+Process Time Taken: 1.09394 seconds
+
+DateTime 2025-04-30 01:05:38: 
+		Processing Method : MPI
+Process Time Taken: 0.709366 seconds
+
+DateTime 2025-04-30 01:05:39: 
+		Processing Method : MPI
+Process Time Taken: 0.583624 seconds
+
+DateTime 2025-04-30 01:05:40: 
+		Processing Method : MPI
+Process Time Taken: 0.204036 seconds
+
+DateTime 2025-04-30 01:05:40: 
+		Processing Method : MPI
+Process Time Taken: 0.509465 seconds
+
+DateTime 2025-04-30 01:05:41: 
+		Processing Method : MPI
+Process Time Taken: 0.141199 seconds
+
+DateTime 2025-04-30 01:05:41: 
+		Processing Method : MPI
+Process Time Taken: 0.101961 seconds
+
+DateTime 2025-04-30 01:05:42: 
+		Processing Method : MPI
+Process Time Taken: 0.625547 seconds
+
+DateTime 2025-04-30 01:05:42: 
+		Processing Method : MPI
+Process Time Taken: 0.0695036 seconds
+
+DateTime 2025-04-30 01:05:42: 
+		Processing Method : MPI
+Process Time Taken: 0.0445919 seconds
+
+DateTime 2025-04-30 01:05:42: 
+		Processing Method : MPI
+Process Time Taken: 0.309864 seconds
+
+DateTime 2025-04-30 01:05:43: 
+		Processing Method : MPI
+Process Time Taken: 0.260875 seconds
+
+DateTime 2025-04-30 01:05:43: 
+		Processing Method : MPI
+Process Time Taken: 0.0503802 seconds
+
+DateTime 2025-04-30 01:05:43: 
+		Processing Method : MPI
+Process Time Taken: 0.0479142 seconds
+
+DateTime 2025-04-30 01:05:43: 
+		Processing Method : MPI
+Process Time Taken: 0.0620843 seconds
+
+DateTime 2025-04-30 01:05:43: 
+		Processing Method : MPI
+Process Time Taken: 0.0351301 seconds
+
+DateTime 2025-04-30 01:05:43: 
+		Processing Method : MPI
+Process Time Taken: 0.0499902 seconds
+
+DateTime 2025-04-30 01:05:43: 
+		Processing Method : MPI
+Process Time Taken: 0.0525639 seconds
+
+DateTime 2025-04-30 01:05:43: 
+		Processing Method : MPI
+Process Time Taken: 0.0390064 seconds
+
+DateTime 2025-04-30 01:05:44: 
+		Processing Method : MPI
+Process Time Taken: 0.124976 seconds
+
+DateTime 2025-04-30 01:05:44: 
+		Processing Method : MPI
+Process Time Taken: 0.0802532 seconds
+
+DateTime 2025-04-30 01:05:44: 
+		Processing Method : MPI
+Process Time Taken: 0.508603 seconds
+
+DateTime 2025-04-30 01:05:47: 
+		Processing Method : MPI
+Process Time Taken: 1.31106 seconds
+
+DateTime 2025-04-30 01:05:47: 
+		Processing Method : MPI
+Process Time Taken: 0.056923 seconds
+
+DateTime 2025-04-30 01:05:47: 
+		Processing Method : MPI
+Process Time Taken: 0.0714647 seconds
+
+DateTime 2025-04-30 01:05:48: 
+		Processing Method : MPI
+Process Time Taken: 0.524862 seconds
+
+DateTime 2025-04-30 01:05:48: 
+		Processing Method : MPI
+Process Time Taken: 0.0920983 seconds
+
+DateTime 2025-04-30 01:05:48: 
+		Processing Method : MPI
+Process Time Taken: 0.0504913 seconds
+
+DateTime 2025-04-30 01:05:48: 
+		Processing Method : MPI
+Process Time Taken: 0.17687 seconds
+
+DateTime 2025-04-30 01:05:48: 
+		Processing Method : MPI
+Process Time Taken: 0.047679 seconds
+
+DateTime 2025-04-30 01:05:50: 
+		Processing Method : MPI
+Process Time Taken: 0.925398 seconds
+
+DateTime 2025-04-30 01:05:50: 
+		Processing Method : MPI
+Process Time Taken: 0.328579 seconds
+
+DateTime 2025-04-30 01:05:51: 
+		Processing Method : MPI
+Process Time Taken: 0.485698 seconds
+
+DateTime 2025-04-30 01:05:52: 
+		Processing Method : MPI
+Process Time Taken: 0.265614 seconds
+
+DateTime 2025-04-30 01:05:52: 
+		Processing Method : MPI
+Process Time Taken: 0.193208 seconds
+
+DateTime 2025-04-30 01:05:52: 
+		Processing Method : MPI
+Process Time Taken: 0.379593 seconds
+
+DateTime 2025-04-30 01:05:52: 
+		Processing Method : MPI
+Process Time Taken: 0.0564823 seconds
+
+DateTime 2025-04-30 01:05:53: 
+		Processing Method : MPI
+Process Time Taken: 0.175922 seconds
+
+DateTime 2025-04-30 01:05:53: 
+		Processing Method : MPI
+Process Time Taken: 0.273177 seconds
+
+DateTime 2025-04-30 01:05:53: 
+		Processing Method : MPI
+Process Time Taken: 0.0459003 seconds
+
+DateTime 2025-04-30 01:05:53: 
+		Processing Method : MPI
+Process Time Taken: 0.0369877 seconds
+
+DateTime 2025-04-30 01:05:54: 
+		Processing Method : MPI
+Process Time Taken: 0.288878 seconds
+
+DateTime 2025-04-30 01:05:54: 
+		Processing Method : MPI
+Process Time Taken: 0.35705 seconds
+
+DateTime 2025-04-30 01:05:55: 
+		Processing Method : MPI
+Process Time Taken: 0.207795 seconds
+
+DateTime 2025-04-30 01:05:55: 
+		Processing Method : MPI
+Process Time Taken: 0.0480856 seconds
+
+DateTime 2025-04-30 01:05:55: 
+		Processing Method : MPI
+Process Time Taken: 0.122487 seconds
+
+DateTime 2025-04-30 01:05:55: 
+		Processing Method : MPI
+Process Time Taken: 0.0844769 seconds
+
+DateTime 2025-04-30 01:05:55: 
+		Processing Method : MPI
+Process Time Taken: 0.238601 seconds
+
+DateTime 2025-04-30 01:05:56: 
+		Processing Method : MPI
+Process Time Taken: 0.614233 seconds
+
+DateTime 2025-04-30 01:05:56: 
+		Processing Method : MPI
+Process Time Taken: 0.0672803 seconds
+
+DateTime 2025-04-30 01:05:57: 
+		Processing Method : MPI
+Process Time Taken: 0.153962 seconds
+
+DateTime 2025-04-30 01:05:57: 
+		Processing Method : MPI
+Process Time Taken: 0.240713 seconds
+
+DateTime 2025-04-30 01:05:57: 
+		Processing Method : MPI
+Process Time Taken: 0.197451 seconds
+
+DateTime 2025-04-30 01:05:58: 
+		Processing Method : MPI
+Process Time Taken: 0.18409 seconds
+
+DateTime 2025-04-30 01:05:58: 
+		Processing Method : MPI
+Process Time Taken: 0.108996 seconds
+
+DateTime 2025-04-30 01:05:58: 
+		Processing Method : MPI
+Process Time Taken: 0.0938018 seconds
+
+DateTime 2025-04-30 01:05:59: 
+		Processing Method : MPI
+Process Time Taken: 0.399849 seconds
+
+DateTime 2025-04-30 01:05:59: 
+		Processing Method : MPI
+Process Time Taken: 0.04794 seconds
+
+DateTime 2025-04-30 01:05:59: 
+		Processing Method : MPI
+Process Time Taken: 0.333297 seconds
+
+DateTime 2025-04-30 01:06:00: 
+		Processing Method : MPI
+Process Time Taken: 0.430773 seconds
+
+DateTime 2025-04-30 01:06:00: 
+		Processing Method : MPI
+Process Time Taken: 0.16202 seconds
+
+DateTime 2025-04-30 01:06:00: 
+		Processing Method : MPI
+Process Time Taken: 0.050593 seconds
+
+DateTime 2025-04-30 01:06:00: 
+		Processing Method : MPI
+Process Time Taken: 0.0534675 seconds
+
+DateTime 2025-04-30 01:06:00: 
+		Processing Method : MPI
+Process Time Taken: 0.0721196 seconds
+
+DateTime 2025-04-30 01:06:01: 
+		Processing Method : MPI
+Process Time Taken: 0.140567 seconds
+
+DateTime 2025-04-30 01:06:01: 
+		Processing Method : MPI
+Process Time Taken: 0.105259 seconds
+
+DateTime 2025-04-30 01:06:01: 
+		Processing Method : MPI
+Process Time Taken: 0.0684006 seconds
+
+DateTime 2025-04-30 01:06:01: 
+		Processing Method : MPI
+Process Time Taken: 0.227041 seconds
+
+DateTime 2025-04-30 01:06:02: 
+		Processing Method : MPI
+Process Time Taken: 0.232857 seconds
+
+DateTime 2025-04-30 01:06:02: 
+		Processing Method : MPI
+Process Time Taken: 0.286558 seconds
+
+DateTime 2025-04-30 01:06:02: 
+		Processing Method : MPI
+Process Time Taken: 0.309563 seconds
+
+DateTime 2025-04-30 01:06:03: 
+		Processing Method : MPI
+Process Time Taken: 0.15368 seconds
+
+DateTime 2025-04-30 01:06:03: 
+		Processing Method : MPI
+Process Time Taken: 0.0519002 seconds
+
+DateTime 2025-04-30 01:06:03: 
+		Processing Method : MPI
+Process Time Taken: 0.197404 seconds
+
+DateTime 2025-04-30 01:06:03: 
+		Processing Method : MPI
+Process Time Taken: 0.0504044 seconds
+
+DateTime 2025-04-30 01:06:03: 
+		Processing Method : MPI
+Process Time Taken: 0.0776753 seconds
+
+DateTime 2025-04-30 01:06:03: 
+		Processing Method : MPI
+Process Time Taken: 0.0541912 seconds
+
+DateTime 2025-04-30 01:06:03: 
+		Processing Method : MPI
+Process Time Taken: 0.0433996 seconds
+
+DateTime 2025-04-30 01:06:04: 
+		Processing Method : MPI
+Process Time Taken: 0.431116 seconds
+
+DateTime 2025-04-30 01:06:05: 
+		Processing Method : MPI
+Process Time Taken: 0.307507 seconds
+
+DateTime 2025-04-30 01:06:07: 
+		Processing Method : MPI
+Process Time Taken: 1.5658 seconds
+
+DateTime 2025-04-30 01:06:07: 
+		Processing Method : MPI
+Process Time Taken: 0.124387 seconds
+
+DateTime 2025-04-30 01:06:08: 
+		Processing Method : MPI
+Process Time Taken: 0.138728 seconds
+
+DateTime 2025-04-30 01:06:08: 
+		Processing Method : MPI
+Process Time Taken: 0.0990219 seconds
+
+DateTime 2025-04-30 01:06:09: 
+		Processing Method : MPI
+Process Time Taken: 1.06203 seconds
+
+DateTime 2025-04-30 01:06:10: 
+		Processing Method : MPI
+Process Time Taken: 0.18493 seconds
+
+DateTime 2025-04-30 01:06:10: 
+		Processing Method : MPI
+Process Time Taken: 0.0574539 seconds
+
+DateTime 2025-04-30 01:06:10: 
+		Processing Method : MPI
+Process Time Taken: 0.0598094 seconds
+
+DateTime 2025-04-30 01:06:10: 
+		Processing Method : MPI
+Process Time Taken: 0.054098 seconds
+
+DateTime 2025-04-30 01:06:10: 
+		Processing Method : MPI
+Process Time Taken: 0.20451 seconds
+
+DateTime 2025-04-30 01:06:10: 
+		Processing Method : MPI
+Process Time Taken: 0.0632235 seconds
+
+DateTime 2025-04-30 01:06:10: 
+		Processing Method : MPI
+Process Time Taken: 0.103 seconds
+
+DateTime 2025-04-30 01:06:11: 
+		Processing Method : MPI
+Process Time Taken: 0.173341 seconds
+
+DateTime 2025-04-30 01:06:16: 
+		Processing Method : MPI
+Process Time Taken: 2.97389 seconds
+
+DateTime 2025-04-30 01:06:16: 
+		Processing Method : MPI
+Process Time Taken: 0.341809 seconds
+
+DateTime 2025-04-30 01:06:16: 
+		Processing Method : MPI
+Process Time Taken: 0.139356 seconds
+
+DateTime 2025-04-30 01:06:17: 
+		Processing Method : MPI
+Process Time Taken: 0.0741065 seconds
+
+DateTime 2025-04-30 01:06:17: 
+		Processing Method : MPI
+Process Time Taken: 0.0918147 seconds
+
+DateTime 2025-04-30 01:06:20: 
+		Processing Method : MPI
+Process Time Taken: 2.06047 seconds
+
+DateTime 2025-04-30 01:06:22: 
+		Processing Method : MPI
+Process Time Taken: 1.20387 seconds
+
+DateTime 2025-04-30 01:06:22: 
+		Processing Method : MPI
+Process Time Taken: 0.0634734 seconds
+
+DateTime 2025-04-30 01:06:23: 
+		Processing Method : MPI
+Process Time Taken: 0.114025 seconds
+
+DateTime 2025-04-30 01:06:23: 
+		Processing Method : MPI
+Process Time Taken: 0.508707 seconds
+
+DateTime 2025-04-30 01:06:24: 
+		Processing Method : MPI
+Process Time Taken: 0.0447377 seconds
+
+DateTime 2025-04-30 01:06:24: 
+		Processing Method : MPI
+Process Time Taken: 0.0570894 seconds
+
+DateTime 2025-04-30 01:06:24: 
+		Processing Method : MPI
+Process Time Taken: 0.207477 seconds
+
+DateTime 2025-04-30 01:06:26: 
+		Processing Method : MPI
+Process Time Taken: 1.41785 seconds
+
+DateTime 2025-04-30 01:06:27: 
+		Processing Method : MPI
+Process Time Taken: 0.0986316 seconds
+
+DateTime 2025-04-30 01:06:27: 
+		Processing Method : MPI
+Process Time Taken: 0.096474 seconds
+
+DateTime 2025-04-30 01:06:27: 
+		Processing Method : MPI
+Process Time Taken: 0.0529866 seconds
+
+DateTime 2025-04-30 01:06:27: 
+		Processing Method : MPI
+Process Time Taken: 0.0345845 seconds
+
+DateTime 2025-04-30 01:06:27: 
+		Processing Method : MPI
+Process Time Taken: 0.243355 seconds
+
+DateTime 2025-04-30 01:06:27: 
+		Processing Method : MPI
+Process Time Taken: 0.119487 seconds
+
+DateTime 2025-04-30 01:06:28: 
+		Processing Method : MPI
+Process Time Taken: 0.0589262 seconds
+
+DateTime 2025-04-30 01:06:28: 
+		Processing Method : MPI
+Process Time Taken: 0.151362 seconds
+
+DateTime 2025-04-30 01:06:28: 
+		Processing Method : MPI
+Process Time Taken: 0.101273 seconds
+
+DateTime 2025-04-30 01:06:28: 
+		Processing Method : MPI
+Process Time Taken: 0.0645204 seconds
+
+DateTime 2025-04-30 01:06:28: 
+		Processing Method : MPI
+Process Time Taken: 0.132831 seconds
+
+DateTime 2025-04-30 01:06:29: 
+		Processing Method : MPI
+Process Time Taken: 0.212338 seconds
+
+DateTime 2025-04-30 01:06:29: 
+		Processing Method : MPI
+Process Time Taken: 0.0511085 seconds
+
+DateTime 2025-04-30 01:06:29: 
+		Processing Method : MPI
+Process Time Taken: 0.116006 seconds
+
+DateTime 2025-04-30 01:06:29: 
+		Processing Method : MPI
+Process Time Taken: 0.0417378 seconds
+
+DateTime 2025-04-30 01:06:29: 
+		Processing Method : MPI
+Process Time Taken: 0.0388929 seconds
+
+DateTime 2025-04-30 01:06:29: 
+		Processing Method : MPI
+Process Time Taken: 0.0847219 seconds
+
+DateTime 2025-04-30 01:06:29: 
+		Processing Method : MPI
+Process Time Taken: 0.0458588 seconds
+
+DateTime 2025-04-30 01:06:29: 
+		Processing Method : MPI
+Process Time Taken: 0.0928692 seconds
+
+DateTime 2025-04-30 01:06:30: 
+		Processing Method : MPI
+Process Time Taken: 0.261162 seconds
+
+DateTime 2025-04-30 01:06:30: 
+		Processing Method : MPI
+Process Time Taken: 0.258953 seconds
+
+DateTime 2025-04-30 01:06:30: 
+		Processing Method : MPI
+Process Time Taken: 0.0604628 seconds
+
+DateTime 2025-04-30 01:06:31: 
+		Processing Method : MPI
+Process Time Taken: 0.107603 seconds
+
+DateTime 2025-04-30 01:06:31: 
+		Processing Method : MPI
+Process Time Taken: 0.0411049 seconds
+
+DateTime 2025-04-30 01:06:31: 
+		Processing Method : MPI
+Process Time Taken: 0.378069 seconds
+
+DateTime 2025-04-30 01:06:31: 
+		Processing Method : MPI
+Process Time Taken: 0.125893 seconds
+
+DateTime 2025-04-30 01:06:32: 
+		Processing Method : MPI
+Process Time Taken: 0.164155 seconds
+
+DateTime 2025-04-30 01:06:32: 
+		Processing Method : MPI
+Process Time Taken: 0.18027 seconds
+
+DateTime 2025-04-30 01:06:32: 
+		Processing Method : MPI
+Process Time Taken: 0.125215 seconds
+
+DateTime 2025-04-30 01:06:32: 
+		Processing Method : MPI
+Process Time Taken: 0.0601001 seconds
+
+DateTime 2025-04-30 01:06:33: 
+		Processing Method : MPI
+Process Time Taken: 0.262723 seconds
+
+DateTime 2025-04-30 01:06:33: 
+		Processing Method : MPI
+Process Time Taken: 0.0798477 seconds
+
+DateTime 2025-04-30 01:06:33: 
+		Processing Method : MPI
+Process Time Taken: 0.0594905 seconds
+
+DateTime 2025-04-30 01:06:33: 
+		Processing Method : MPI
+Process Time Taken: 0.283425 seconds
+
+DateTime 2025-04-30 01:06:34: 
+		Processing Method : MPI
+Process Time Taken: 0.550137 seconds
+
+DateTime 2025-04-30 01:06:34: 
+		Processing Method : MPI
+Process Time Taken: 0.183026 seconds
+
+DateTime 2025-04-30 01:06:35: 
+		Processing Method : MPI
+Process Time Taken: 0.387479 seconds
+
+DateTime 2025-04-30 01:06:35: 
+		Processing Method : MPI
+Process Time Taken: 0.178964 seconds
+
+DateTime 2025-04-30 01:06:36: 
+		Processing Method : MPI
+Process Time Taken: 0.269642 seconds
+
+DateTime 2025-04-30 01:06:36: 
+		Processing Method : MPI
+Process Time Taken: 0.133253 seconds
+
+DateTime 2025-04-30 01:06:48: 
+		Processing Method : MPI
+Process Time Taken: 6.53853 seconds
+
+DateTime 2025-04-30 01:16:07: 
+		Processing Method : Serial
+Process Time Taken: 405.396 seconds
+
+DateTime 2025-04-30 02:30:48: 
+		Processing Method : OpenMP
+Process Time Taken: 0.26342 seconds
+
+DateTime 2025-04-30 02:34:45: 
+		Processing Method : OpenMP
+Process Time Taken: 0.0508744 seconds
+
+DateTime 2025-04-30 02:37:31: 
+		Processing Method : OpenMP
+Process Time Taken: 107.152 seconds
+
+DateTime 2025-04-30 02:55:30: 
+		Processing Method : Cuda
+Process Time Taken: 56.4128 seconds
+
+DateTime 2025-05-07 00:06:12: 
+		Processing Method : Serial
+Process Time Taken: 657.275 seconds
+
+DateTime 2025-05-07 00:29:19: 
+		Processing Method : Serial
+Process Time Taken: 0.137895 seconds
+
+DateTime 2025-05-07 00:49:53: 
+		Processing Method : Serial
+Process Time Taken: 3.19205 seconds
+
+DateTime 2025-05-07 00:51:06: 
+		Processing Method : Serial
+Process Time Taken: 2.76594 seconds
+
+DateTime 2025-05-07 10:15:46: 
+		Processing Method : Serial
+Process Time Taken: 3.02051 seconds
+
+DateTime 2025-05-07 10:19:42: 
+		Processing Method : Serial
+Process Time Taken: 2.77704 seconds
+
+DateTime 2025-05-07 10:20:06: 
+		Processing Method : Serial
+Process Time Taken: 0.736809 seconds
+
+DateTime 2025-05-07 10:56:15: 
+		Processing Method : OpenMP
+Process Time Taken: 1.14035 seconds
+
+DateTime 2025-05-07 10:59:46: 
+		Processing Method : OpenMP
+Process Time Taken: 0.329446 seconds
+
+DateTime 2025-05-07 11:10:23: 
+		Processing Method : Serial
+Process Time Taken: 0.276817 seconds
+
+DateTime 2025-05-07 11:12:54: 
+		Processing Method : Serial
+Process Time Taken: 0.17048 seconds
+
+DateTime 2025-05-07 11:14:02: 
+		Processing Method : Serial
+Process Time Taken: 0.184413 seconds
+
+DateTime 2025-05-07 11:26:24: 
+		Processing Method : Serial
+Process Time Taken: 0.197667 seconds
+
+DateTime 2025-05-07 11:33:11: 
+		Processing Method : Serial
+Process Time Taken: 0.158999 seconds
+
+DateTime 2025-05-07 12:54:31: 
+		Processing Method : MPI
+Process Time Taken: 2.26425 seconds
+
+DateTime 2025-05-07 12:59:16: 
+		Processing Method : MPI
+Process Time Taken: 1.97574 seconds
+
+DateTime 2025-05-08 20:35:37: 
+		Processing Method : Cuda
+Process Time Taken: 1.88132 seconds
+
+DateTime 2025-05-08 21:28:06: 
+		Processing Method : Serial
+Process Time Taken: 0.420704 seconds
+
+DateTime 2025-05-08 21:34:32: 
+		Processing Method : Serial
+Process Time Taken: 349.999 seconds

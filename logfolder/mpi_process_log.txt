@@ -1,0 +1,22 @@
+
+2025-05-07 12:54:31:
+		ImageName: img1.jpg
+		ImageSizeBefore: 731.000000 KB
+		ImageSizeAfter: 2924.000000 KB
+		DimensionBefore: 1024 x 731
+		DimensionAfter: 2048 x 1462
+		ProcessDateTime: 2025-05-07 12:54:31
+		ProcessedTime: 2.264254 s
+		ScaleFactor: 2.000000
+		SharpenLevel: 2.000000
+
+2025-05-07 12:59:16:
+		ImageName: img1.jpg
+		ImageSizeBefore: 731.000000 KB
+		ImageSizeAfter: 2924.000000 KB
+		DimensionBefore: 1024 x 731
+		DimensionAfter: 2048 x 1462
+		ProcessDateTime: 2025-05-07 12:59:15
+		ProcessedTime: 1.975744 s
+		ScaleFactor: 2.000000
+		SharpenLevel: 2.000000
