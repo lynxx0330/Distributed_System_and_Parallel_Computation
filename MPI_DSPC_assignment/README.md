@@ -1,7 +1,7 @@
-This is MPI image processing for the super resolution task.
+## This is MPI image processing for the super resolution task.
 
 It requires the setup of the OpenCV library and MPI (Message Passing Interface) environment to be installed in your system.
-
+```
 The step to install the OpenCV library is as follows:
     1. Proceed to their official website: https://opencv.org/releases/.
     2. Download the latest version of OpenCV according to your operating system.
@@ -42,6 +42,7 @@ To set up the OpenCV and MPI library in Visual Studio 2022, follow these steps:
 
     8. On the Configuration Properties > General > C++ Language Standard, Use ISO C++20 Standard (/std:c++20) to suit the filesystem usage in the code.
     9. Click Apply and OK to save the changes.
+```
 
 It is an image processing task that takes a low resolution image and upscales it to a higher resolution image using OpenCV and MPI.
 
@@ -50,7 +51,7 @@ The task is done using distributed processing with MPI, where each process handl
 The task is done in a single function that takes a list of images and a scale factor as input. The function returns a list of upscaled images.
 
 To use the application, you cannot just double click the executable. You must launch it through the MPI runtime. (For parallel purpose)
-
+```
 If use terminal, you have to perform the following steps:
     1. proceed to the folder where the compiled application is located (in project folder/x64/debug).
     2. move or copy the application back to the project folder where the source code is located (in project folder).
@@ -59,18 +60,17 @@ If use terminal, you have to perform the following steps:
    mpiexec -n <number of processes> <exe name> <image name> <scale factor>
     e.g.
      mpiexec -n 16 MPI_DSPC_assignment.exe image.jpg 2
-
+```
 Additional Information:
 
 <exe name> is the must to enter to run the application with the terminal
 
 <image name> is the image name that you want to upscale, or you can enter "0" to process all the image in the given folder : assignment\raw_image
-
+```
     ensure the folder arrangement is arrange as below: <path to> assignment
                                                             |-- raw_image
                                                             |-- <your project folder>
-
-<scale factor> is the scale factor that you want to use to upscale the image,
-   or you can enter "-1" to use a declared list of scale for the processing (from 1 to 3, interval 0.2)
+```
+<scale factor> is the scale factor that you want to use to upscale the image, or you can enter "-1" to use a declared list of scale for the processing (from 1 to 3, interval 0.2)
 
 <image name> and <scale factor> is not the must, if you leave them empty you will redirected to interactive Command-Line Interface.
