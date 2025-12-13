@@ -33,7 +33,7 @@ The task is done in a single function that takes a list of images and a scale fa
 
 To use the application, you can just double click on the compiled application
 
-
+```
 If use terminal, you have to perform the following steps:
 	1. proceed to the folder where the compiled application is located (in project folder/x64/debug).
 	2. move or copy the application back to the project folder where the source code is located (in project folder).
@@ -41,6 +41,7 @@ If use terminal, you have to perform the following steps:
 	4. run the following command: ``` <folder path> > <exe name> <image name> <scale factor> ```
 		e.g.
 			``` C:\Users\user\Desktop\super_resolution> SERIAL_DSPC_assignment.exe image.jpg 2 ```
+```
 
 ### Additional Information: 
 * <exe name> is the must to enter to run the application with the terminal
